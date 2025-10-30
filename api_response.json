@@ -1,0 +1,103 @@
+{
+  "error": "OK",
+  "limit": 1,
+  "offset": 0,
+  "number_of_page_results": 1,
+  "number_of_total_results": 122,
+  "status_code": 1,
+  "results": [
+    {
+      "aliases": "Sonic Mania Plus",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-54733/",
+      "date_added": "2016-07-22 19:25:13",
+      "date_last_updated": "2020-09-25 14:03:51",
+      "deck": "An official throwback to the early-'90s Sega Genesis roots of the Sonic the Hedgehog series from some notable creators of the series's fanwork.",
+      "description": "<h2>Overview</h2><figure data-align=\"right\" data-size=\"small\" data-img-src=\"https://static.giantbomb.com/uploads/original/9/97089/2872039-main.png\" data-ref-id=\"1300-2872039\" data-ratio=\"0.575\" data-width=\"1280\" data-embed-type=\"image\" style=\"width: 1280px\"><a class=\"fluid-height\" style=\"padding-bottom:57.5%\" href=\"https://static.giantbomb.com/uploads/original/9/97089/2872039-main.png\" data-ref-id=\"1300-2872039\"><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_small/9/97089/2872039-main.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/9/97089/2872039-main.png 1280w, https://www.giantbomb.com/a/uploads/scale_super/9/97089/2872039-main.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/9/97089/2872039-main.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/9/97089/2872039-main.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></a></figure><p>Sonic Mania is a 2D side-scrolling platformer developed by a group of <a href=\"/indie/3015-2911/\" data-ref-id=\"3015-2911\">indie</a> studios (composed of project lead <a href=\"/christian-whitehead/3010-12844/\" data-ref-id=\"3010-12844\">Christian Whitehead</a>, programmer <a href=\"/headcannon/3010-12843/\" data-ref-id=\"3010-12843\">Headcannon</a>, and some designers and composers of <a href=\"/pagodawest-games/3010-8518/\" data-ref-id=\"3010-8518\">PagodaWest</a>) and published digitally by <a href=\"/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a> for the <a href=\"/xbox-one/3045-145/\" data-ref-id=\"3045-145\">Xbox One</a>, <a href=\"/playstation-4/3045-146/\" data-ref-id=\"3045-146\">PlayStation 4</a>, and <a href=\"/nintendo-switch/3045-157/\" data-ref-id=\"3045-157\">Nintendo Switch</a> on August 15, 2017. It was later released for the <a href=\"/pc/3045-94/\" data-ref-id=\"3045-94\">PC</a> on August 29, 2017.</p><p>Developed as an official collaborative effort between creators previously known for <a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a> fanwork (including the enhanced ports of <a href=\"/sonic-cd/3030-14433/\" data-ref-id=\"3030-14433\">Sonic CD</a>, <a href=\"/sonic-the-hedgehog/3030-2465/\" data-ref-id=\"3030-2465\">Sonic the Hedgehog</a>, and <a href=\"/sonic-the-hedgehog-2/3030-1662/\" data-ref-id=\"3030-1662\">Sonic the Hedgehog 2</a>), Sonic Mania is <a href=\"/deliberately-retro/3015-996/\" data-ref-id=\"3015-996\">heavily stylized</a> on the series's original early-'90s <a href=\"/genesis/3045-6/\" data-ref-id=\"3045-6\">Genesis</a>-based platformers. Along with <a href=\"/sonic-forces/3030-54734/\" data-ref-id=\"3030-54734\">Sonic Forces</a>, it was announced in commemoration of the series's 25th anniversary.</p><p>Players control one of three playable heroes (<a href=\"/sonic-the-hedgehog/3005-73/\" data-ref-id=\"3005-73\">Sonic</a>, <a href=\"/tails/3005-45/\" data-ref-id=\"3005-45\">Tails</a>, or <a href=\"/knuckles/3005-204/\" data-ref-id=\"3005-204\">Knuckles</a>), each with their own unique abilities, as they navigate their way through the hostile robotic forces of <a href=\"/dr-robotnik/3005-293/\" data-ref-id=\"3005-293\">Dr. Eggman</a>, who is harnessing the power of a mysterious gemstone. Along with remastered versions of classic levels from the series, the game features a variety of new locales (each with their own unique obstacles and puzzles).</p><p>The game later received a paid \"Encore\" DLC on July 17, 2018, adding two new characters (<a href=\"/mighty-the-armadillo/3005-3544/\" data-ref-id=\"3005-3544\">Mighty the Armadillo</a> and <a href=\"/ray-the-flying-squirrel/3005-3857/\" data-ref-id=\"3005-3857\">Ray the Flying Squirrel</a>, each with their own unique abilities), an alternate Story Mode (known as \"Encore Mode\", featuring an expanded \"buddy\" mechanic), and an expanded Competition Mode (with four-player split-screen support). The XONE, PS4, and Switch versions received a retail release, titled <em>Sonic Mania Plus</em>, at the same date with the DLC added (along with a bonus reversible cover, art book, and holographic sleeve).</p><h2>System Requirements</h2><h3>PC</h3><table data-max-width=\"true\"><thead><tr><th scope=\"col\">PC Minimum</th><th scope=\"col\">PC Recommended</th></tr></thead><tbody><tr><td><ul><li>Operating System: Windows 7</li><li>Processor: Pentium 4 1.6GHz</li><li>Memory: 2 GB RAM</li><li>Graphics: DirectX 9.0c compliant video card 32MB</li><li>DirectX: Version 9.0c</li><li>Storage: 100 MB available space</li><li>Sound Card: DirectX 9.0c Compatible</li></ul></td><td><ul><li>Operating System: Windows 7 / 8 / 10</li><li>Processor: Core 2 Duo</li><li>Memory: 2 GB RAM</li><li>Graphics: DirectX 9.0c compliant video card 256MB</li><li>DirectX: Version 9.0c</li><li>Storage: 100 MB available space</li><li>Sound Card: DirectX 9.0c Compatible</li></ul></td></tr></tbody></table><p> </p><h2>External Links</h2><ul><li><a href=\"http://www.sega.com/games/sonicmania\" rel=\"nofollow \">Sonic Mania Official Site</a></li></ul>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-54733",
+      "id": 54733,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "image_tags": "All Images"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-54733/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 14
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-54733/?filter=image_tag:PAX%20West%202016",
+          "name": "PAX West 2016",
+          "total": 3
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-54733/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 8
+        }
+      ],
+      "name": "Sonic Mania",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-18/",
+          "id": 18,
+          "name": "PEGI: 7+"
+        }
+      ],
+      "original_release_date": "2017-08-15",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-94/",
+          "id": 94,
+          "name": "PC",
+          "site_detail_url": "https://www.giantbomb.com/pc/3045-94/",
+          "abbreviation": "PC"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-145/",
+          "id": 145,
+          "name": "Xbox One",
+          "site_detail_url": "https://www.giantbomb.com/xbox-one/3045-145/",
+          "abbreviation": "XONE"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-146/",
+          "id": 146,
+          "name": "PlayStation 4",
+          "site_detail_url": "https://www.giantbomb.com/playstation-4/3045-146/",
+          "abbreviation": "PS4"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-157/",
+          "id": 157,
+          "name": "Nintendo Switch",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-switch/3045-157/",
+          "abbreviation": "NSW"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-199/",
+          "id": 199,
+          "name": "Amazon Luna",
+          "site_detail_url": "https://www.giantbomb.com/amazon-luna/3045-199/",
+          "abbreviation": "LUNA"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-mania/3030-54733/",
+      "resource_type": "game"
+    }
+  ],
+  "version": "1.0"
+}

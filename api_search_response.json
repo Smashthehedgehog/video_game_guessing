@@ -1,0 +1,1103 @@
+{
+  "error": "OK",
+  "limit": 10,
+  "offset": 0,
+  "number_of_page_results": 10,
+  "number_of_total_results": 122,
+  "status_code": 1,
+  "results": [
+    {
+      "aliases": "Sonic Mania Plus",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-54733/",
+      "date_added": "2016-07-22 19:25:13",
+      "date_last_updated": "2020-09-25 14:03:51",
+      "deck": "An official throwback to the early-'90s Sega Genesis roots of the Sonic the Hedgehog series from some notable creators of the series's fanwork.",
+      "description": "<h2>Overview</h2><figure data-align=\"right\" data-size=\"small\" data-img-src=\"https://static.giantbomb.com/uploads/original/9/97089/2872039-main.png\" data-ref-id=\"1300-2872039\" data-ratio=\"0.575\" data-width=\"1280\" data-embed-type=\"image\" style=\"width: 1280px\"><a class=\"fluid-height\" style=\"padding-bottom:57.5%\" href=\"https://static.giantbomb.com/uploads/original/9/97089/2872039-main.png\" data-ref-id=\"1300-2872039\"><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_small/9/97089/2872039-main.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/9/97089/2872039-main.png 1280w, https://www.giantbomb.com/a/uploads/scale_super/9/97089/2872039-main.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/9/97089/2872039-main.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/9/97089/2872039-main.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></a></figure><p>Sonic Mania is a 2D side-scrolling platformer developed by a group of <a href=\"/indie/3015-2911/\" data-ref-id=\"3015-2911\">indie</a> studios (composed of project lead <a href=\"/christian-whitehead/3010-12844/\" data-ref-id=\"3010-12844\">Christian Whitehead</a>, programmer <a href=\"/headcannon/3010-12843/\" data-ref-id=\"3010-12843\">Headcannon</a>, and some designers and composers of <a href=\"/pagodawest-games/3010-8518/\" data-ref-id=\"3010-8518\">PagodaWest</a>) and published digitally by <a href=\"/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a> for the <a href=\"/xbox-one/3045-145/\" data-ref-id=\"3045-145\">Xbox One</a>, <a href=\"/playstation-4/3045-146/\" data-ref-id=\"3045-146\">PlayStation 4</a>, and <a href=\"/nintendo-switch/3045-157/\" data-ref-id=\"3045-157\">Nintendo Switch</a> on August 15, 2017. It was later released for the <a href=\"/pc/3045-94/\" data-ref-id=\"3045-94\">PC</a> on August 29, 2017.</p><p>Developed as an official collaborative effort between creators previously known for <a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a> fanwork (including the enhanced ports of <a href=\"/sonic-cd/3030-14433/\" data-ref-id=\"3030-14433\">Sonic CD</a>, <a href=\"/sonic-the-hedgehog/3030-2465/\" data-ref-id=\"3030-2465\">Sonic the Hedgehog</a>, and <a href=\"/sonic-the-hedgehog-2/3030-1662/\" data-ref-id=\"3030-1662\">Sonic the Hedgehog 2</a>), Sonic Mania is <a href=\"/deliberately-retro/3015-996/\" data-ref-id=\"3015-996\">heavily stylized</a> on the series's original early-'90s <a href=\"/genesis/3045-6/\" data-ref-id=\"3045-6\">Genesis</a>-based platformers. Along with <a href=\"/sonic-forces/3030-54734/\" data-ref-id=\"3030-54734\">Sonic Forces</a>, it was announced in commemoration of the series's 25th anniversary.</p><p>Players control one of three playable heroes (<a href=\"/sonic-the-hedgehog/3005-73/\" data-ref-id=\"3005-73\">Sonic</a>, <a href=\"/tails/3005-45/\" data-ref-id=\"3005-45\">Tails</a>, or <a href=\"/knuckles/3005-204/\" data-ref-id=\"3005-204\">Knuckles</a>), each with their own unique abilities, as they navigate their way through the hostile robotic forces of <a href=\"/dr-robotnik/3005-293/\" data-ref-id=\"3005-293\">Dr. Eggman</a>, who is harnessing the power of a mysterious gemstone. Along with remastered versions of classic levels from the series, the game features a variety of new locales (each with their own unique obstacles and puzzles).</p><p>The game later received a paid \"Encore\" DLC on July 17, 2018, adding two new characters (<a href=\"/mighty-the-armadillo/3005-3544/\" data-ref-id=\"3005-3544\">Mighty the Armadillo</a> and <a href=\"/ray-the-flying-squirrel/3005-3857/\" data-ref-id=\"3005-3857\">Ray the Flying Squirrel</a>, each with their own unique abilities), an alternate Story Mode (known as \"Encore Mode\", featuring an expanded \"buddy\" mechanic), and an expanded Competition Mode (with four-player split-screen support). The XONE, PS4, and Switch versions received a retail release, titled <em>Sonic Mania Plus</em>, at the same date with the DLC added (along with a bonus reversible cover, art book, and holographic sleeve).</p><h2>System Requirements</h2><h3>PC</h3><table data-max-width=\"true\"><thead><tr><th scope=\"col\">PC Minimum</th><th scope=\"col\">PC Recommended</th></tr></thead><tbody><tr><td><ul><li>Operating System: Windows 7</li><li>Processor: Pentium 4 1.6GHz</li><li>Memory: 2 GB RAM</li><li>Graphics: DirectX 9.0c compliant video card 32MB</li><li>DirectX: Version 9.0c</li><li>Storage: 100 MB available space</li><li>Sound Card: DirectX 9.0c Compatible</li></ul></td><td><ul><li>Operating System: Windows 7 / 8 / 10</li><li>Processor: Core 2 Duo</li><li>Memory: 2 GB RAM</li><li>Graphics: DirectX 9.0c compliant video card 256MB</li><li>DirectX: Version 9.0c</li><li>Storage: 100 MB available space</li><li>Sound Card: DirectX 9.0c Compatible</li></ul></td></tr></tbody></table><p> </p><h2>External Links</h2><ul><li><a href=\"http://www.sega.com/games/sonicmania\" rel=\"nofollow \">Sonic Mania Official Site</a></li></ul>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-54733",
+      "id": 54733,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/8/82063/2926543-sonicmania_key_art_1489651437.jpg",
+        "image_tags": "All Images"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-54733/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 14
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-54733/?filter=image_tag:PAX%20West%202016",
+          "name": "PAX West 2016",
+          "total": 3
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-54733/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 8
+        }
+      ],
+      "name": "Sonic Mania",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-18/",
+          "id": 18,
+          "name": "PEGI: 7+"
+        }
+      ],
+      "original_release_date": "2017-08-15",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-94/",
+          "id": 94,
+          "name": "PC",
+          "site_detail_url": "https://www.giantbomb.com/pc/3045-94/",
+          "abbreviation": "PC"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-145/",
+          "id": 145,
+          "name": "Xbox One",
+          "site_detail_url": "https://www.giantbomb.com/xbox-one/3045-145/",
+          "abbreviation": "XONE"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-146/",
+          "id": 146,
+          "name": "PlayStation 4",
+          "site_detail_url": "https://www.giantbomb.com/playstation-4/3045-146/",
+          "abbreviation": "PS4"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-157/",
+          "id": 157,
+          "name": "Nintendo Switch",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-switch/3045-157/",
+          "abbreviation": "NSW"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-199/",
+          "id": 199,
+          "name": "Amazon Luna",
+          "site_detail_url": "https://www.giantbomb.com/amazon-luna/3045-199/",
+          "abbreviation": "LUNA"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-mania/3030-54733/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": "Sonic Toon: Island Adventure",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-46482/",
+      "date_added": "2014-06-03 07:48:51",
+      "date_last_updated": "2021-05-28 07:31:07",
+      "deck": "A Nintendo 3DS tie-in to the \"Sonic Boom\" spin-off television series (and partner game to Sonic Boom: Rise of Lyric).",
+      "description": "<h2>Overview</h2><p>Sonic Boom: Shattered Crystal (known in Japan as <em>Sonic Toon: Island Adventure</em>) is a 2D side-scrolling platformer developed by <a href=\"/sanzaru-games/3010-6291/\" data-ref-id=\"3010-6291\">Sanzaru</a> (under supervision by <a href=\"/sonic-team/3010-781/\" data-ref-id=\"3010-781\">Sonic Team</a>) and published by <a href=\"/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a> for the <a href=\"/nintendo-3ds/3045-117/\" data-ref-id=\"3045-117\">Nintendo 3DS</a> on November 11, 2014 in North America, on November 21, 2014 in Europe, and on December 18, 2014 in Japan.</p><p>Alongside <a href=\"/sonic-boom-rise-of-lyric/3030-45349/\" data-ref-id=\"3030-45349\">Sonic Boom: Rise of Lyric</a> for the <a href=\"/wii-u/3045-139/\" data-ref-id=\"3045-139\">Wii U</a>, the game was built for the <a href=\"http://en.wikipedia.org/wiki/Sonic_Boom_%28TV_series%29\" rel=\"nofollow \" data-ref-id=\"false\">Sonic Boom</a> French-American CGI-animated television series (a <a href=\"https://www.giantbomb.com/spin-off/3015-1100/\" data-ref-id=\"3015-1100\">spin-off</a> of the main <a href=\"https://www.giantbomb.com/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a> game series). It later received a sequel in 2016, titled <a href=\"/sonic-boom-fire-ice/3030-49881/\" data-ref-id=\"3030-49881\">Sonic Boom: Fire &amp; Ice</a>.</p><p>The game follows a rag-tag group of heroes (<a href=\"https://www.giantbomb.com/sonic-the-hedgehog/3005-73/\" data-ref-id=\"3005-73\">Sonic the Hedgehog</a>, <a href=\"https://www.giantbomb.com/tails/3005-45/\" data-ref-id=\"3005-45\">Miles \"Tails\" Prower</a>, <a href=\"https://www.giantbomb.com/knuckles/3005-204/\" data-ref-id=\"3005-204\">Knuckles the Echidna</a>, and newcomer <a href=\"/sticks-the-jungle-badger/3005-29515/\" data-ref-id=\"3005-29515\">Sticks the Jungle Badger</a>) who must rescue <a href=\"/amy-rose/3005-948/\" data-ref-id=\"3005-948\">Amy Rose</a> from the villain <a href=\"/lyric-the-last-ancient/3005-30832/\" data-ref-id=\"3005-30832\">Lyric</a>. Players can switch between the four heroes, each with their own special abilities.</p>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-46482",
+      "id": 46482,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/8/82063/2698273-sbsc.jpg",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/8/82063/2698273-sbsc.jpg",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/8/82063/2698273-sbsc.jpg",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/8/82063/2698273-sbsc.jpg",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/8/82063/2698273-sbsc.jpg",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/8/82063/2698273-sbsc.jpg",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/8/82063/2698273-sbsc.jpg",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/8/82063/2698273-sbsc.jpg",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/8/82063/2698273-sbsc.jpg",
+        "image_tags": "All Images,Box Art"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-46482/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 12
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-46482/?filter=image_tag:Box%20Art",
+          "name": "Box Art",
+          "total": 4
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-46482/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 8
+        }
+      ],
+      "name": "Sonic Boom: Shattered Crystal",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-6/",
+          "id": 6,
+          "name": "ESRB: E"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-18/",
+          "id": 18,
+          "name": "PEGI: 7+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-25/",
+          "id": 25,
+          "name": "CERO: A"
+        }
+      ],
+      "original_release_date": "2014-11-11",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-117/",
+          "id": 117,
+          "name": "Nintendo 3DS",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-3ds/3045-117/",
+          "abbreviation": "3DS"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-138/",
+          "id": 138,
+          "name": "Nintendo 3DS eShop",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-3ds-eshop/3045-138/",
+          "abbreviation": "3DSE"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-boom-shattered-crystal/3030-46482/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": "Sonic Toon: Ancient Treasure\r\nSonic Toon: Taiko no Hihou",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-45349/",
+      "date_added": "2014-02-06 11:20:08",
+      "date_last_updated": "2021-05-28 07:20:45",
+      "deck": "A Wii U tie-in to the \"Sonic Boom\" spin-off television series, following Sonic the Hedgehog and his three chatty friends as they work together to foil the plans of an ancient snake-like monster.",
+      "description": "<h2>Overview</h2><figure data-ref-id=\"1300-2598922\" data-img-src=\"https://static.giantbomb.com/uploads/original/8/82063/2598922-sonic_boom-11.jpg\" data-size=\"small\" data-align=\"right\" data-ratio=\"0.63375\" data-width=\"800\" data-embed-type=\"image\" style=\"width: 800px\"><a class=\"fluid-height\" style=\"padding-bottom:63.4%\" href=\"https://static.giantbomb.com/uploads/original/8/82063/2598922-sonic_boom-11.jpg\" data-ref-id=\"1300-2598922\"><img alt=\"Tails, Knuckles, Sonic, and Amy, based on their \"></a><figcaption>Tails, Knuckles, Sonic, and Amy, based on their \"Sonic Boom\" designs. </figcaption></figure><p>Sonic Boom: Rise of Lyric (known in Japan as <em>Sonic Toon: Taiko no Hihou</em>, the sub-title loosely translating to \"Ancient Treasure\") is a 3D action-adventure platformer developed by <a href=\"/big-red-button-entertainment/3010-6439/\" data-ref-id=\"3010-6439\">Big Red Button</a> (under supervision by <a href=\"/sonic-team/3010-781/\" data-ref-id=\"3010-781\">Sonic Team</a>) and published by <a href=\"/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a> for the <a href=\"/wii-u/3045-139/\" data-ref-id=\"3045-139\">Wii U</a> on November 11, 2014 in North America, on November 21, 2014 in Europe, and on December 18, 2014 in Japan.</p><p>Alongside <a href=\"/sonic-boom-shattered-crystal/3030-46482/\" data-ref-id=\"3030-46482\">Sonic Boom: Shattered Crystal</a> for the <a href=\"/nintendo-3ds/3045-117/\" data-ref-id=\"3045-117\">Nintendo 3DS</a>, the game was built for the <a href=\"http://en.wikipedia.org/wiki/Sonic_Boom_%28TV_series%29\" rel=\"nofollow \" data-ref-id=\"false\">Sonic Boom</a> French-American CGI-animated television series (a <a href=\"/spin-off/3015-1100/\" data-ref-id=\"3015-1100\">spin-off</a> of the main <a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a> game series).</p><p>The game follows a rag-tag group of heroes (<a href=\"/sonic-the-hedgehog/3005-73/\" data-ref-id=\"3005-73\">Sonic the Hedgehog</a>, <a href=\"/tails/3005-45/\" data-ref-id=\"3005-45\">Miles \"Tails\" Prower</a>, <a href=\"/knuckles/3005-204/\" data-ref-id=\"3005-204\">Knuckles the Echidna</a>, and <a href=\"/amy-rose/3005-948/\" data-ref-id=\"3005-948\">Amy Rose</a>) who must stop the plans of a powerful <a href=\"/snakes/3015-3548/\" data-ref-id=\"3015-3548\">snake</a>-like villain (<a href=\"/lyric-the-last-ancient/3005-30832/\" data-ref-id=\"3005-30832\">Lyric</a>) they accidentally released from an ancient tomb. Players can switch between the four heroes, each with their own special abilities.</p><p>The game was built in <a href=\"/cryengine-3/3015-2917/\" data-ref-id=\"3015-2917\">CryEngine 3</a>, is the first game developed by Big Red Button (founded by two <a href=\"/naughty-dog-inc/3010-827/\" data-ref-id=\"3010-827\">Naughty Dog</a> vets), and supports local two-player co-op via <a href=\"/two-screen-multiplayer/3015-7585/\" data-ref-id=\"3015-7585\">Two-Screen Multiplayer</a>.</p>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-45349",
+      "id": 45349,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/8/82063/2670413-sbrol.jpg",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/8/82063/2670413-sbrol.jpg",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/8/82063/2670413-sbrol.jpg",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/8/82063/2670413-sbrol.jpg",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/8/82063/2670413-sbrol.jpg",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/8/82063/2670413-sbrol.jpg",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/8/82063/2670413-sbrol.jpg",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/8/82063/2670413-sbrol.jpg",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/8/82063/2670413-sbrol.jpg",
+        "image_tags": "All Images,Box Art"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-45349/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 46
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-45349/?filter=image_tag:Box%20Art",
+          "name": "Box Art",
+          "total": 4
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-45349/?filter=image_tag:Concept%20Art",
+          "name": "Concept Art",
+          "total": 10
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-45349/?filter=image_tag:PAX%20Prime%202014",
+          "name": "PAX Prime 2014",
+          "total": 10
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-45349/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 16
+        }
+      ],
+      "name": "Sonic Boom: Rise of Lyric",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-29/",
+          "id": 29,
+          "name": "ESRB: E10+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-18/",
+          "id": 18,
+          "name": "PEGI: 7+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-25/",
+          "id": 25,
+          "name": "CERO: A"
+        }
+      ],
+      "original_release_date": "2014-11-11",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-139/",
+          "id": 139,
+          "name": "Wii U",
+          "site_detail_url": "https://www.giantbomb.com/wii-u/3045-139/",
+          "abbreviation": "WiiU"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-boom-rise-of-lyric/3030-45349/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": "Sonic Colours\nSonic Colors Ultimate",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-31428/",
+      "date_added": "2010-05-26 08:44:05",
+      "date_last_updated": "2025-02-28 18:39:26",
+      "deck": "Sonic Colors sees the Blue Blur boldly going to space in a 2D/3D hybrid platformer featuring power-ups, large stages, and some of the fastest speeds in the Sonic series.",
+      "description": "<h2>Overview</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/11512/1384169-4639658251_54f56822ec.jpg\" data-ref-id=\"1300-1384169\" data-size=\"small\" data-ratio=\"0.75\" data-width=\"500\" data-embed-type=\"image\" style=\"width: 500px\"><a class=\"fluid-height\" style=\"padding-bottom:75.0%\" href=\"https://static.giantbomb.com/uploads/original/1/11512/1384169-4639658251_54f56822ec.jpg\" data-ref-id=\"1300-1384169\"><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_small/1/11512/1384169-4639658251_54f56822ec.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/11512/1384169-4639658251_54f56822ec.jpg 500w, https://www.giantbomb.com/a/uploads/scale_medium/1/11512/1384169-4639658251_54f56822ec.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/1/11512/1384169-4639658251_54f56822ec.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></a></figure><p>Sonic Colors (Sonic Colours in Europe) is either of two action platforming titles from <a href=\"/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a>, <a href=\"/sonic-team/3010-781/\" data-ref-id=\"3010-781\">Sonic Team</a> and <a href=\"/dimps-corporation/3010-119/\" data-ref-id=\"3010-119\">Dimps</a> -- one for <a href=\"/wii/3045-36/\" data-ref-id=\"3045-36\">Nintendo Wii</a>, the other an offshoot title for <a href=\"/nintendo-ds/3045-52/\" data-ref-id=\"3045-52\">Nintendo DS</a>. It brings a distinct new setting to the Sonic series, going after the fantastical rather than realism, and takes inspiration from games like <a href=\"/super-mario-galaxy/3025-1347/\" data-ref-id=\"3025-1347\">Mario Galaxy</a> to become an evolution of the <a href=\"/sonic-adventure/3030-7852/\" data-ref-id=\"3030-7852\">3D Sonic games</a>, as opposed to the throwback to the 2D classics like <a href=\"/sonic-the-hedgehog-4-episode-1/3030-28078/\" data-ref-id=\"3030-28078\">Sonic 4</a>.</p><p>There are two Sonic Colors games: a full 3D one for <a href=\"/wii/3045-36/\" data-ref-id=\"3045-36\">Wii</a>, and a 2D one for <a href=\"/nintendo-ds/3045-52/\" data-ref-id=\"3045-52\">Nintendo DS</a>, and both were released on November 16, 2010. Sega has stated that if Sonic Colors for Wii sells well enough, they might port the game to the <a href=\"/playstation-3/3045-35/\" data-ref-id=\"3045-35\">Playstation 3</a> and <a href=\"/xbox-360/3045-20/\" data-ref-id=\"3045-20\">Xbox 360</a>. However, a version for PlayStation 3 or Xbox 360 has yet to be announced, even over a year after Sonic Colors for Wii was released.</p><h2>Sonic Colors for Wii</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/2/27239/1403723-4701737511_b0a9a7957d_b.jpg\" data-ref-id=\"1300-1403723\" data-size=\"medium\" data-ratio=\"0.599609375\" data-width=\"1024\" data-embed-type=\"image\" style=\"width: 1024px\"><a class=\"fluid-height\" style=\"padding-bottom:60.0%\" href=\"https://static.giantbomb.com/uploads/original/2/27239/1403723-4701737511_b0a9a7957d_b.jpg\" data-ref-id=\"1300-1403723\"><img alt=\"Sonic explores Tropical Resort.\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/2/27239/1403723-4701737511_b0a9a7957d_b.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/2/27239/1403723-4701737511_b0a9a7957d_b.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_super/2/27239/1403723-4701737511_b0a9a7957d_b.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/2/27239/1403723-4701737511_b0a9a7957d_b.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></a><figcaption>Sonic explores Tropical Resort.</figcaption></figure><p>The Wii game is a spiritual sequel to the ''daytime'' Sonic stages of <a href=\"/sonic-unleashed/3030-20953/\" data-ref-id=\"3030-20953\">Sonic Unleashed</a>. The stages are in full 3D in which Sonic can run and jump in any direction, periodically changing to a fixed 2D perspective for gameplay along a 2D plane, reminiscent of the original <a href=\"/genesis/3045-6/\" data-ref-id=\"3045-6\">Genesis/Megadrive</a> Sonic titles. The 2D part of the stages take up roughly half of the levels, with plenty of vertical level design for platforming. The 3D segments, however, are narrow, and encourage high speed acrobatics.</p><p>But unlike Sonic Unleashed's gameplay, Sonic Colors allows the speedy rodent to collect Wisps, colorful floating aliens that give him special abilities upon flicking the Wii remote. (Unless the player opts out of motion controls and uses a Wii Classic Controller, which the game supports.) These power-ups include abilities such turning into a drill that lets Sonic dig through rock or water, or increasing his speed while he bounces from the walls like a laser. Only one Wisp can be used at a time, and the power-ups have a gauge that displays how long they will last.</p><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/2/27239/1403725-4702369776_3b35f6a132_b.jpg\" data-ref-id=\"1300-1403725\" data-size=\"medium\" data-ratio=\"0.599609375\" data-width=\"1024\" data-embed-type=\"image\" style=\"width: 1024px\"><a class=\"fluid-height\" style=\"padding-bottom:60.0%\" href=\"https://static.giantbomb.com/uploads/original/2/27239/1403725-4702369776_3b35f6a132_b.jpg\" data-ref-id=\"1300-1403725\"><img alt=\"Sonic rides the rail in Sweet Mountain Zone.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_medium/2/27239/1403725-4702369776_3b35f6a132_b.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/2/27239/1403725-4702369776_3b35f6a132_b.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_super/2/27239/1403725-4702369776_3b35f6a132_b.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/2/27239/1403725-4702369776_3b35f6a132_b.jpg 480w\"><noscript><img alt=\"Sonic rides the rail in Sweet Mountain Zone.\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/2/27239/1403725-4702369776_3b35f6a132_b.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/2/27239/1403725-4702369776_3b35f6a132_b.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_super/2/27239/1403725-4702369776_3b35f6a132_b.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/2/27239/1403725-4702369776_3b35f6a132_b.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></noscript></a><figcaption>Sonic rides the rail in Sweet Mountain Zone.</figcaption></figure><p>The levels are sizable and feature a very large amount of hidden paths and items, mostly accessible only with a specific power-up. For example, there are various pockets of air underground that contain hidden emblems and <a href=\"../../gold-rings/93-84/\" rel=\"nofollow \">rings</a> that require a drill to access, but the power-up can run out of juice before Sonic can get there, causing Sonic to literally be buried in his grave.</p><p>Sonic is the only playable character in Sonic Colors for Wii. This is also the first game in the Sonic series, along with <a href=\"/sonic-free-riders/3030-31719/\" data-ref-id=\"3030-31719\">Sonic Free Riders</a>, to use his new voice actor.</p><h2>Sonic Colors for DS</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1450/1453822-20570sweet_mountain_4.jpg\" data-ref-id=\"1300-1453822\" data-size=\"small\" data-ratio=\"1.5\" data-width=\"256\" data-embed-type=\"image\" style=\"width: 256px\"><a class=\"fluid-height\" style=\"padding-bottom:150.0%\" href=\"https://static.giantbomb.com/uploads/original/0/1450/1453822-20570sweet_mountain_4.jpg\" data-ref-id=\"1300-1453822\"><img alt=\"Sweet Mountain Zone on the Nintendo DS\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 256px) 100vw, 256px\" data-width=\"256\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/0/1450/1453822-20570sweet_mountain_4.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/1450/1453822-20570sweet_mountain_4.jpg 256w\"><noscript><img alt=\"Sweet Mountain Zone on the Nintendo DS\" src=\"https://www.giantbomb.com/a/uploads/original/0/1450/1453822-20570sweet_mountain_4.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1450/1453822-20570sweet_mountain_4.jpg 256w\" sizes=\"(max-width: 256px) 100vw, 256px\" data-width=\"256\"></noscript></a><figcaption>Sweet Mountain Zone on the Nintendo DS</figcaption></figure><p>The DS game is a spiritual sequel to <a href=\"/sonic-rush/3030-9479/\" data-ref-id=\"3030-9479\">Sonic Rush</a> and <a href=\"/sonic-rush-adventure/3030-12778/\" data-ref-id=\"3030-12778\">Sonic Rush Adventure</a>. The stages are in full 2D, with the boss battles in full 3D, expanding to both screens of the handheld. It also incorporates the Boost Gauge from Dimps' previous games. However, like the Wii version, the Wisps also make an appearance and function as power-ups, two of which are exclusive to the DS version. Each Wisp can also activate certain stage mechanisms, like igniting a rocket that allows Sonic to fly over a large segment of the stage.</p><p>The bosses from the DS game will not be available on the Wii game, and the Wii bosses will not appear on the DS game. However, the DS levels make a cameo appearance in the backgrounds of the Wii game, while the same goes for the Wii version of the DS levels, giving the impression that each version shows a different view of the same world.</p><h2>Story</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/11512/1384178-4640469436_708c23f35c.jpg\" data-ref-id=\"1300-1384178\" data-size=\"small\" data-ratio=\"1.2165450121655\" data-width=\"411\" data-embed-type=\"image\" style=\"width: 411px\"><a class=\"fluid-height\" style=\"padding-bottom:121.7%\" href=\"https://static.giantbomb.com/uploads/original/1/11512/1384178-4640469436_708c23f35c.jpg\" data-ref-id=\"1300-1384178\"><img alt=\"Poster for Eggman's amusement park.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 526px) 100vw, 526px\" data-width=\"526\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/1/11512/1384178-4640469436_708c23f35c.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/1/11512/1384178-4640469436_708c23f35c.jpg 411w\"><noscript><img alt=\"Poster for Eggman's amusement park.\" src=\"https://www.giantbomb.com/a/uploads/original/1/11512/1384178-4640469436_708c23f35c.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/11512/1384178-4640469436_708c23f35c.jpg 411w\" sizes=\"(max-width: 526px) 100vw, 526px\" data-width=\"526\"></noscript></a><figcaption>Poster for Eggman's amusement park.</figcaption></figure><p>Interested in the native Wisps, <a href=\"/dr-robotnik/3005-293/\" data-ref-id=\"3005-293\">Dr. Eggman (aka Robotnik)</a> has pulled their home planets together using a large tractor beam, and converted each planet into a large amusement park. Each planet was given a theme, with one planet being a full Las Vegas casino, another filled by mountains of giant donuts and candy, and another converted into a tropical water park.</p><p>Dr. Robotnik controls the theme park and periodically speaks through the PA system to rant about his opinions on the world, the amusement park costumers, Sonic the Hedgehog, and someone leaving their car's lights on in the parking lot. Each Wisp Sonic finds will help him defeat the boss battle of the attractions, using their specific abilities to exploit the stage and their weaknesses.</p><p>The story is written by the writers of <a href=\"/madworld/3030-21173/\" data-ref-id=\"3030-21173\">MadWorld</a>.</p><h2>Development</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/5911/1459949-planet_wisp_1_1_6.jpg\" data-ref-id=\"1300-1459949\" data-size=\"small\" data-ratio=\"1.5390625\" data-width=\"256\" data-embed-type=\"image\" style=\"width: 256px\"><a class=\"fluid-height\" style=\"padding-bottom:153.9%\" href=\"https://static.giantbomb.com/uploads/original/0/5911/1459949-planet_wisp_1_1_6.jpg\" data-ref-id=\"1300-1459949\"><img alt=\"Sonic Colors (DS)\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 256px) 100vw, 256px\" data-width=\"256\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/0/5911/1459949-planet_wisp_1_1_6.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/5911/1459949-planet_wisp_1_1_6.jpg 256w\"><noscript><img alt=\"Sonic Colors (DS)\" src=\"https://www.giantbomb.com/a/uploads/original/0/5911/1459949-planet_wisp_1_1_6.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/5911/1459949-planet_wisp_1_1_6.jpg 256w\" sizes=\"(max-width: 256px) 100vw, 256px\" data-width=\"256\"></noscript></a><figcaption>Sonic Colors (DS)</figcaption></figure><p>Developed by the same team that created <a href=\"/sonic-and-the-secret-rings/3030-2512/\" data-ref-id=\"3030-2512\">Sonic and the Secret Rings</a> and <a href=\"/sonic-and-the-black-knight/3030-21247/\" data-ref-id=\"3030-21247\">Sonic and the Black Knight</a>, they wanted to again bring Sonic to play in a new world he has never gone to before, this time a very large and dangerous amusement park. Development began as a watered down Wii version of Sonic Generations, but SEGA executives wanted another Sonic game to roll out in holiday 2010, so the project became Sonic Colors. After the bad receptions of <a href=\"/sonic-the-hedgehog/3030-20584/\" data-ref-id=\"3030-20584\">Sonic 2006</a>, Sonic Unleashed, and Black Knight, they decided to move away from getting the hedgehog to do realistic human things, and go back to the more imaginative and fantastical ideas that fit the character better.</p><blockquote><p><b>\"By adding game elements that didn't fit with Sonic's traditional sense of speed, I think the recent titles in the series have failed to play to Sonic's strengths.\"</b></p><p>-Takashi Iizuka, producer</p></blockquote><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/5911/1459920-sweet_factory___4_.jpg\" data-ref-id=\"1300-1459920\" data-size=\"medium\" data-ratio=\"0.59982638888889\" data-width=\"1152\" data-embed-type=\"image\" style=\"width: 1152px\"><a class=\"fluid-height\" style=\"padding-bottom:60.0%\" href=\"https://static.giantbomb.com/uploads/original/0/5911/1459920-sweet_factory___4_.jpg\" data-ref-id=\"1300-1459920\"><img alt=\"Sonic Colors (Wii)\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/5911/1459920-sweet_factory___4_.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/5911/1459920-sweet_factory___4_.jpg 1152w, https://www.giantbomb.com/a/uploads/scale_super/0/5911/1459920-sweet_factory___4_.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/5911/1459920-sweet_factory___4_.jpg 480w\"><noscript><img alt=\"Sonic Colors (Wii)\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/5911/1459920-sweet_factory___4_.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/5911/1459920-sweet_factory___4_.jpg 1152w, https://www.giantbomb.com/a/uploads/scale_super/0/5911/1459920-sweet_factory___4_.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/5911/1459920-sweet_factory___4_.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></noscript></a><figcaption>Sonic Colors (Wii)</figcaption></figure><p>The producer for the game, <a href=\"/takashi-iizuka/3040-33657/\" data-ref-id=\"3040-33657\">Takashi Iizuka</a>, began by bringing Sonic to a new, more cartoon-like sense of style, with brighter colors and more imaginative surroundings and characters. Described as a game primarily aimed for kids, the team decided to base each stage on a popular theme park attraction, and then blow it up to fit an entire planet.</p><p>This time they tried to let Sonic do something that made sense to his character, unlike their previous attempts at making him a were-hog or letting him handle a sword. When asked about Sonic, people always come up with speed, but the developers could not find any way to make Sonic's speed a main part of the gameplay, so they came up with a transformation system that gave him moves that fit with the nature of speed, like allowing him to pass through walls of rock or run over water. They made sure for those power-ups to remain a temporary transformation so that they do not dominate the gameplay, and keep Sonic always in motion with his traditional abilities.</p><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/8/80248/1421710-sonic_colors_32_noscale.jpg\" data-ref-id=\"1300-1421710\" data-size=\"medium\" data-ratio=\"0.6\" data-width=\"600\" data-embed-type=\"image\" style=\"width: 600px\"><a class=\"fluid-height\" style=\"padding-bottom:60.0%\" href=\"https://static.giantbomb.com/uploads/original/8/80248/1421710-sonic_colors_32_noscale.jpg\" data-ref-id=\"1300-1421710\"><img alt=\"Drilling on a 2D segment.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_medium/8/80248/1421710-sonic_colors_32_noscale.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/8/80248/1421710-sonic_colors_32_noscale.jpg 600w, https://www.giantbomb.com/a/uploads/scale_medium/8/80248/1421710-sonic_colors_32_noscale.jpg 480w\"><noscript><img alt=\"Drilling on a 2D segment.\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/8/80248/1421710-sonic_colors_32_noscale.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/8/80248/1421710-sonic_colors_32_noscale.jpg 600w, https://www.giantbomb.com/a/uploads/scale_medium/8/80248/1421710-sonic_colors_32_noscale.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></noscript></a><figcaption>Drilling on a 2D segment.</figcaption></figure><p>While <a href=\"/sonic-the-hedgehog-4-episode-1/3030-28078/\" data-ref-id=\"3030-28078\">Sonic the Hedgehog 4</a> is meant for the Sonic crowd that prefers the older games, this game is made for the audience that prefers the 3D games. Aiming both games at different markets keep them from competing against each other. However, fans say that it is unavoidable, with classic Sonic fans complaining that speed is entirely the wrong way to go with the series, claiming that platforming was the basis for the character. However, bad press from the Sonic 4 leaks, and positive impressions from the E3 demos of this game brought more hype for Sonic Colors.</p>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-31428",
+      "id": 31428,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/20/201266/3699618-3374044048-co4wd.jpg",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/20/201266/3699618-3374044048-co4wd.jpg",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/20/201266/3699618-3374044048-co4wd.jpg",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/20/201266/3699618-3374044048-co4wd.jpg",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/20/201266/3699618-3374044048-co4wd.jpg",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/20/201266/3699618-3374044048-co4wd.jpg",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/20/201266/3699618-3374044048-co4wd.jpg",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/20/201266/3699618-3374044048-co4wd.jpg",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/20/201266/3699618-3374044048-co4wd.jpg",
+        "image_tags": "All Images"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-31428/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 151
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-31428/?filter=image_tag:Box%20Art",
+          "name": "Box Art",
+          "total": 6
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-31428/?filter=image_tag:Concept%20Art",
+          "name": "Concept Art",
+          "total": 9
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-31428/?filter=image_tag:DS%20Screenshots",
+          "name": "DS Screenshots",
+          "total": 49
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-31428/?filter=image_tag:PAX%20Prime%202010",
+          "name": "PAX Prime 2010",
+          "total": 2
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-31428/?filter=image_tag:Publicity",
+          "name": "Publicity",
+          "total": 5
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-31428/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 120
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-31428/?filter=image_tag:Wii%20Screenshots",
+          "name": "Wii Screenshots",
+          "total": 70
+        }
+      ],
+      "name": "Sonic Colors",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-6/",
+          "id": 6,
+          "name": "ESRB: E"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-7/",
+          "id": 7,
+          "name": "PEGI: 3+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-25/",
+          "id": 25,
+          "name": "CERO: A"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-18/",
+          "id": 18,
+          "name": "PEGI: 7+"
+        }
+      ],
+      "original_release_date": "2010-11-12",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-36/",
+          "id": 36,
+          "name": "Wii",
+          "site_detail_url": "https://www.giantbomb.com/wii/3045-36/",
+          "abbreviation": "Wii"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-52/",
+          "id": 52,
+          "name": "Nintendo DS",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-ds/3045-52/",
+          "abbreviation": "DS"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-94/",
+          "id": 94,
+          "name": "PC",
+          "site_detail_url": "https://www.giantbomb.com/pc/3045-94/",
+          "abbreviation": "PC"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-145/",
+          "id": 145,
+          "name": "Xbox One",
+          "site_detail_url": "https://www.giantbomb.com/xbox-one/3045-145/",
+          "abbreviation": "XONE"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-146/",
+          "id": 146,
+          "name": "PlayStation 4",
+          "site_detail_url": "https://www.giantbomb.com/playstation-4/3045-146/",
+          "abbreviation": "PS4"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-157/",
+          "id": 157,
+          "name": "Nintendo Switch",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-switch/3045-157/",
+          "abbreviation": "NSW"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-199/",
+          "id": 199,
+          "name": "Amazon Luna",
+          "site_detail_url": "https://www.giantbomb.com/amazon-luna/3045-199/",
+          "abbreviation": "LUNA"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-colors/3030-31428/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": "Sonic World Adventure",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-20953/",
+      "date_added": "2008-07-08 14:16:28",
+      "date_last_updated": "2025-05-18 12:35:45",
+      "deck": "A foiled attempt at stopping Eggman has unleashed a dark, powerful creature from the planet's core, and Sonic the Hedgehog must use his newfound lycantrophy to stop it in this installment of the Sonic the Hedgehog series of platformers.",
+      "description": "<h2>Overview</h2><figure data-align=\"right\" data-size=\"small\" data-img-src=\"https://www.giantbomb.com/a/uploads/original/0/5458/2435204-sonic%20unleashed.png\" data-ref-id=\"1300-2435204\" data-ratio=\"0.5625\" data-width=\"1920\" data-embed-type=\"image\" style=\"width: 1920px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://www.giantbomb.com/a/uploads/original/0/5458/2435204-sonic%20unleashed.png\" data-ref-id=\"1300-2435204\"><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_small/0/5458/2435204-sonic%20unleashed.png\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/5458/2435204-sonic%20unleashed.png 1920w, https://www.giantbomb.com/a/uploads/scale_super/0/5458/2435204-sonic%20unleashed.png 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/5458/2435204-sonic%20unleashed.png 480w, https://www.giantbomb.com/a/uploads/scale_small/0/5458/2435204-sonic%20unleashed.png 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></a></figure><p>Sonic Unleashed, known in Japan as <em>Sonic World Adventure</em>, is a 3D action-adventure platformer developed by <a href=\"/sonic-team/3010-781/\" data-ref-id=\"3010-781\">Sonic Team</a> (along with <a href=\"/dimps-corporation/3010-119/\" data-ref-id=\"3010-119\">Dimps</a> for the Wii and PS2 versions) and published by <a href=\"/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a> for the <a href=\"/xbox-360/3045-20/\" data-ref-id=\"3045-20\">Xbox 360</a>, <a href=\"/playstation-3/3045-35/\" data-ref-id=\"3045-35\">PlayStation 3</a>, <a href=\"/wii/3045-36/\" data-ref-id=\"3045-36\">Wii</a>, and <a href=\"/playstation-2/3045-19/\" data-ref-id=\"3045-19\">PlayStation 2</a> (outside of Japan) on November-December 2008, with the 360 and PS3 version released in Japan on February 19, 2009.</p><p>Part of the <a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a> series, and a successor to the 2006 game <a href=\"/sonic-the-hedgehog/3030-20584/\" data-ref-id=\"3030-20584\">Sonic the Hedgehog</a>, Sonic Unleashed features a singular campaign combining high-speed platforming levels with slower-paced combat levels, the latter making use of the game's unique <a href=\"/transformation/3015-406/\" data-ref-id=\"3015-406\">transformation</a> for <a href=\"/sonic-the-hedgehog/3005-73/\" data-ref-id=\"3005-73\">the eponymous hero</a> (where due to <a href=\"/lycanthropy/3015-924/\" data-ref-id=\"3015-924\">an affliction</a>, he turns into a <a href=\"/werehog/3015-1087/\" data-ref-id=\"3015-1087\">\"Werehog\"</a> at night).</p><p>The game's story takes place after an attempt at foiling <a href=\"/dr-robotnik/3005-293/\" data-ref-id=\"3005-293\">Doctor Eggman's</a> plans causes Sonic to lose the power of his <a href=\"/chaos-emerald/3055-19/\" data-ref-id=\"3055-19\">Chaos Emeralds</a>, which Eggman then uses to break open the planet's core to unleash <a href=\"/dark-gaia/3005-15819/\" data-ref-id=\"3005-15819\">a powerful beast</a> (whose revelation has the side-effect of transforming Sonic into a wolf-like beast <a href=\"/daynight-cycle/3015-92/\" data-ref-id=\"3015-92\">at certain times of day</a>). Together with a mysterious <a href=\"/amnesia/3015-286/\" data-ref-id=\"3015-286\">amnesiac</a> creature he names <a href=\"/chip/3005-15820/\" data-ref-id=\"3005-15820\">\"Chip\"</a>, Sonic must travel throughout the world to find special \"Gaia Temples\", restore the power of the Emeralds, and restore the planet back to normal.</p><p>Both 360/PS3 and Wii/PS2 versions of the game have significant differences, with the former version featuring explorable <a href=\"/hub-world/3015-1855/\" data-ref-id=\"3015-1855\">hub worlds</a>, lengthier Werehog levels, and a \"Ring Boost\" system, and the latter using a menu-based system, more numerous Werehog levels, and a segmented boosting system. The Wii version also makes use of <a href=\"/motion-control/3015-474/\" data-ref-id=\"3015-474\">motion controls</a>, particularly for the Werehog levels. Digital 360 and PS3 versions were later delisted in the early 2010's, but were re-released in the late 2010's.</p><h2>Gameplay</h2><figure data-align=\"left\" data-size=\"small\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/2940365-capture%20screenshot%202017-05-21%2002-59-58.png\" data-ref-id=\"1300-2940365\" data-ratio=\"0.5625\" data-width=\"1280\" data-embed-type=\"image\" style=\"width: 1280px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/2940365-capture%20screenshot%202017-05-21%2002-59-58.png\" data-ref-id=\"1300-2940365\"><img alt=\"Exploring towns\" src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/2940365-capture%20screenshot%202017-05-21%2002-59-58.png\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/2940365-capture%20screenshot%202017-05-21%2002-59-58.png 1280w, https://www.giantbomb.com/a/uploads/scale_super/0/1486/2940365-capture%20screenshot%202017-05-21%2002-59-58.png 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/2940365-capture%20screenshot%202017-05-21%2002-59-58.png 480w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/2940365-capture%20screenshot%202017-05-21%2002-59-58.png 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></a><figcaption>Exploring towns</figcaption></figure><p>Like <a href=\"/sonic-adventure/3030-7852/\" data-ref-id=\"3030-7852\">Sonic Adventure</a> and <a href=\"/sonic-the-hedgehog/3030-20584/\" data-ref-id=\"3030-20584\">Sonic the Hedgehog</a><i>,</i> Unleashed is broken up between two specific modes: Towns and Action Stages. Towns advance the game's storyline and house NPC characters (which offer side missions or items to Sonic) and generally lead the player to access the next level (an Action Stage) via that town's \"Gaia Gate\". In the PS3/360 Sonic Unleashed, new stages are accessed by collecting Sun and Moon Medals hidden within stages and towns, whereas in Sonic Unleashed for PS2/Wii, Sun and Moon medals are awarded strictly by completing stages. In comparison to past Sonic games, the towns in Sonic Unleashed for PS3/360 are considerably more compact in size and generally can be navigated from end to end in a matter of seconds. However, the Gaia Gates in the PS3/360 Sonic Unleashed, while compact in size, can be immensely confusing to navigate while also being unclear in presenting the player with their next objective to progress through the game.</p><p>The Action/Town stage motif is further broken down by what time of day they're accessed. While the sun is out, players are given control of Sonic the Hedgehog, who is equipped with the ability to boost, drift, homing attack, leg stomp, wall kick, and quick-step (a strafing maneuver). Once the sun sets and day turns to night, Sonic transforms into The Werehog, a shaggy beast who uses his claws to attack enemies and long stretchy arms for platforming. After defeating a certain number of enemies and charging up enough energy, the Werehog can \"Unleash\", making him move faster and hit harder, in addition to being invincible.</p><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/12968/350548-scsh611640.jpg\" data-ref-id=\"1300-350548\" data-size=\"small\" data-ratio=\"0.5625\" data-width=\"960\" data-embed-type=\"image\" style=\"width: 960px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/1/12968/350548-scsh611640.jpg\" data-ref-id=\"1300-350548\"><img alt=\"Werehog action stage gameplay in Sonic Unleashed PS3/360\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_small/1/12968/350548-scsh611640.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/1/12968/350548-scsh611640.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/1/12968/350548-scsh611640.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/1/12968/350548-scsh611640.jpg 320w\"><noscript><img alt=\"Werehog action stage gameplay in Sonic Unleashed PS3/360\" src=\"https://www.giantbomb.com/a/uploads/scale_small/1/12968/350548-scsh611640.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/12968/350548-scsh611640.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/1/12968/350548-scsh611640.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/1/12968/350548-scsh611640.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></noscript></a><figcaption>Werehog action stage gameplay in Sonic Unleashed PS3/360</figcaption></figure><p>In Sonic Unleashed for PS3/360, things like defeating enemies, eating food, and completing certain side missions will earn Sonic experience points that he can use to upgrade his abilities. For Sonic the Hedgehog, Speed and Ring Energy can be upgraded, and for the Werehog, Strength, Combat, Health, Shield, and Unleash can be upgraded, and although the Werehog starts the game with only a small handful of attacks, by upgrading the \"Combat\" ability, over 30 combo attacks in total can eventually become available for the player to choose from. (In Sonic Unleashed for PS2/Wii, the amount of combo attacks available is much fewer.)</p><h2>Locations</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/25/176349-weresonic21.jpg\" data-ref-id=\"1300-176349\" data-size=\"small\" data-ratio=\"0.73388773388773\" data-width=\"481\" data-embed-type=\"image\" style=\"width: 481px\"><a class=\"fluid-height\" style=\"padding-bottom:73.4%\" href=\"https://static.giantbomb.com/uploads/original/0/25/176349-weresonic21.jpg\" data-ref-id=\"1300-176349\"><img alt=\"Behold, the Werehog!\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_small/0/25/176349-weresonic21.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/25/176349-weresonic21.jpg 481w, https://www.giantbomb.com/a/uploads/scale_medium/0/25/176349-weresonic21.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/0/25/176349-weresonic21.jpg 320w\"><noscript><img alt=\"Behold, the Werehog!\" src=\"https://www.giantbomb.com/a/uploads/scale_small/0/25/176349-weresonic21.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/25/176349-weresonic21.jpg 481w, https://www.giantbomb.com/a/uploads/scale_medium/0/25/176349-weresonic21.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/0/25/176349-weresonic21.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></noscript></a><figcaption>Behold, the Werehog!</figcaption></figure><p>The game of <i>Sonic Unleashed </i>spans up to 9 distinct continents. But not all continents are available all of the time -- frequently the player will have to return to locations at specific times of day in order to progress forward in the game. For example, while the player visits the continent of Adabat during the night as the Werehog, they do not return there as Sonic in the day time until some time later.</p><p>Each continent featured in <i>Sonic Unleashed</i> generally has one town hub, one Gaia Gate hub, one main daytime stage act, and up to 4 main nighttime Werehog stage acts. In addition to those, a continent can have one or more more boss encounter (as either Sonic or Werehog), and any number of optional mini-acts to complete. (In <i>Sonic Unleashed</i> for PS2 / Wii, these additional acts are sometimes as long as the main stage.)</p><p>Note that <i>Sonic Unleashed</i> for PS3 / 360 also includes two Tornado shooting stages, which do not take place on any continent.</p><h3>Apotos</h3><ul><li>Stage Name: Windmill Isle</li><li>Based on Mykonos, Greece</li></ul><h3>Spagonia</h3><ul><li>Stage Name: Rooftop Run</li><li>Based on Western Europe</li></ul><h3>Mazuri</h3><ul><li>Stage Name: Savannah Citadel</li><li>Based on Northern Africa</li></ul><h3>Chun-Nan</h3><ul><li>Stage Name: Dragon Road</li><li>Based on China</li></ul><h3>Holoska</h3><ul><li>Stage Name: Cool Edge</li><li>Based on Alaska and the Arctic Circle</li></ul><h3>Shamar</h3><ul><li>Stage Name: Arid Sands</li><li>Based on the ruins of Petra, located in Southeast Asia.</li></ul><h3>Empire City</h3><ul><li>Stage Name: Skyscraper Scamper</li><li>Based on New York City, USA</li></ul><h3>Abadat</h3><ul><li>Stage Name: Jungle Joyride</li><li>Based on Thailand</li></ul><h3>Eggmanland</h3><ul><li>Stage Name: Crimson Carnival</li></ul><h2>Soundtrack</h2><p><a href=\"/tomoya-ohtani/3040-40721/\" data-ref-id=\"3040-40721\">Tomoya Ohtani</a>, one of the soundtrack artists from <a href=\"/sonic-the-hedgehog/3030-20584/\" data-ref-id=\"3030-20584\">Sonic the Hedgehog</a> and <a href=\"/sonic-rush-adventure/3030-12778/\" data-ref-id=\"3030-12778\">Sonic Rush Adventure</a> returns as lead composer on the soundtrack for this game along with Sonic musical veterans <a href=\"/kenichi-tokoi/3040-54819/\" data-ref-id=\"3040-54819\">Kenichi Tokoi</a>, <a href=\"/fumie-kumatani/3040-74739/\" data-ref-id=\"3040-74739\">Fumie Kumatani</a>, Hideaki Kobayashi, <a href=\"/takahito-eguchi/3040-95889/\" data-ref-id=\"3040-95889\">Takahito Eguchi</a>, and <a href=\"/mariko-nanba/3040-91807/\" data-ref-id=\"3040-91807\">Mariko Nanba</a>. Orchestrated tracks for the game were performed by the Tokyo Philharmonic Orchestra. The game contains two vocal tracks:</p><ul><li>\"Endless Possibility\" by <a href=\"/tomoya-ohtani/3040-40721/\" data-ref-id=\"3040-40721\">Tomoya Ohtani</a>, featuring vocals by Jaret Reddick of the band \"Bowling for Soup\".</li><li>\"Dear My Friend\" by <a href=\"/mariko-nanba/3040-91807/\" data-ref-id=\"3040-91807\">Mariko Nanba</a>, performed by Brent Cash, with lyrics by Candie Y</li></ul><h2>Hedgehog Engine</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/1654056-hedgehogengine_demo.jpg\" data-ref-id=\"1300-1654056\" data-size=\"small\" data-ratio=\"1\" data-width=\"1024\" data-embed-type=\"image\" style=\"width: 1024px\"><a class=\"fluid-height\" style=\"padding-bottom:100.0%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/1654056-hedgehogengine_demo.jpg\" data-ref-id=\"1300-1654056\"><img alt=\"The Hedgehog Engine's rendering process.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 640px) 100vw, 640px\" data-width=\"640\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/1654056-hedgehogengine_demo.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/1654056-hedgehogengine_demo.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/1654056-hedgehogengine_demo.jpg 960w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/1654056-hedgehogengine_demo.jpg 640w\"><noscript><img alt=\"The Hedgehog Engine's rendering process.\" src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/1654056-hedgehogengine_demo.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/1654056-hedgehogengine_demo.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/1654056-hedgehogengine_demo.jpg 960w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/1654056-hedgehogengine_demo.jpg 640w\" sizes=\"(max-width: 640px) 100vw, 640px\" data-width=\"640\"></noscript></a><figcaption>The Hedgehog Engine's rendering process.</figcaption></figure><p>Purported to be in development since 2005, <em>Sonic Unleashed's</em> \"Hedgehog Engine\" is a multi-purpose game engine developed by Sega as an alternative to engines like <a href=\"/unreal-engine-3/3015-86/\" data-ref-id=\"3015-86\">Unreal Engine 3</a>, idTech5 and the <a href=\"/source-engine/3015-751/\" data-ref-id=\"3015-751\">Source Engine</a>. At the time of its release, the Hedgehog Engine was most notable for two relatively cutting-edge features: the rapid speed in which it could load streamed texture data off of the disc (eliminating texture pop-in), and its ability to render Global Illumination lighting data.</p><p>Global Illumination is a term used to reference the act of light bouncing off of surfaces. For example, if sunlight streams in through an open window on to a green floor, green light will bounce outwards from that surface and cast the entire room in that color. Hedgehog Engine was one of the first game engines to display this type of lighting technology.</p><p>At the time of release, calculating pre-baked Global Illumination data for a single level in <i>Sonic Unleashed</i> would take a networked render farm of 100 computers an average of 2-3 days.</p><h2>Differences Between Versions</h2><p>Although Sonic Unleashed was released on four different platforms, two different versions of the game exist: the \"High-Def\" version for the Xbox 360 and Playstation 3, developed by Sonic Team, and the \"Standard-Def\" version for the Playstation 2 and Nintendo Wii, co-developed by <a href=\"/dimps-corporation/3010-119/\" data-ref-id=\"3010-119\">Dimps Corporation</a>. Both versions of the game follow roughly the same story, but feature significant differences:</p><ul><li>All of the story-critical events in the Standard-Def version are pre-rendered videos of the High-Def version's real-time cutscenes.</li><li>In the High-Def version of Sonic Unleashed, you must physically traverse towns on foot as Sonic or the Werehog. In the Standard-Def version, towns are relegated to a menu where you select different locations in the area in order to visit them and talk to characters.</li><li>Most NPCs you meet in the High-Def version of Sonic Unleashed can be ignored as you find your way around to the next story beat. In the Standard-Def version, you must click on every location on the map menu and talk to every NPC before progressing forward.</li><li>In the High-Def version of Sonic Unleashed, NPCs can offer optional side missions in order to flesh out the story. None of the NPCs in the Standard-Def version have side missions.</li><li>The player eventually unlocks the ability to use a camera in the High-Def version of Sonic Unleashed, which can be used to exercise evil spirits from possessed NPCs. This mechanic is not present in the Standard-Def version.</li><li>Sun and Moon medals are available to collect in each version of the game. In the High-Def version, medals must be found and collected within towns and levels themselves and are used to open new levels as you progress through the game. In the Standard-Def version, medals are awarded for getting high ranks on levels and are used to unlock bonus content.</li><li>\"Gaia Gate\" sections vary between the two versions: High-Def Gaia Gates are smaller, open areas with enemies and rings where you can find new equippable gear and visit level entrances. Standard-Def Gaia Gates are stone temple areas that only contain level entrances, opened by using keys collected through talking to NPCs in the Town Menu.</li><li>Bonus levels can be discovered by exploring the High-Def version's Gaia Gates. Similar bonus levels are available in the Standard-Def version, but are available from a menu, and are unlocked as you collect medals or reach other progression milestones.</li><li>Two continents were altered for the Standard-Def version of the game: Though you visit Mazuri to fight the Egg Beetle Boss, its associated level \"Savannah Citadel\" is not present in the Standard-Def version, and you never visit Empire City for any reason whatsoever.</li><li>In the High-Def version, Sonic gets one continuous \"boost\" meter that can be permanently extended by spending experience points earned over the course of the game. In the Standard-Def version, the boost meter is broken down in to segments, with each boost expending one individual segment. The boost meter in the Standard-Def version is temporarily extended by collecting rings in each level, and gets reset after the stage is clear.</li><li>Sonic's controls are a little more stiff in the Standard-Def version of the game, offering less fluidity but tighter steering.</li><li>Though a single Werehog level in the High-Def version of the game can last for 15-20 minutes or more, Werehog levels in the Standard-Def version are broken in to four shorter (7-10 minute) sub-levels that are all played one right after another.</li><li>In the High-Def version, the Werehog can run when the player holds down a button. In the Standard-Def version, running is initiated by double tapping a direction on the analog stick. While running, the Werehog is also a little more slippery in the Standard-Def version.</li><li>If playing on the Nintendo Wii for the Standard-Def version, the Werehog's attacks can be executed using <a href=\"/motion-control/3015-474/\" data-ref-id=\"3015-474\">Motion Control</a> Gestures.</li><li>In the High-Def version, players earn experience points via yellow gems dropped from defeated enemies. Experience can be spent to either level up Sonic or the Werehog's different stats. Sonic's stats improve his Max Speed and Boost meter. The Werehog's stats include improving his Life, Strength, Unleash meter, Shield meter, and Combat ability. In the Standard-Def version, only the Werehog can be upgraded, and experience points are spent automatically, with level-ups improving its stats without any choice from the player.</li><li>In the High-Def version, spending experience to upgrade the Werehog's \"Combat Ability\" will unlock 31 different special moves and combos to use during fights. In the Standard-Def version, there are only five of these special moves.</li><li>In both versions of the game, the player is awarded a \"Rank\" at the end of a stage based on their skill. In the High-Def version, Rank is measured based on a player's score, which includes a number of bonuses for finishing levels quickly, grabbing a lot of rings, defeating enemies and executing QTE segments correctly. In the Standard-Def version, a player's rank is measured only based on how quickly the level is completed.</li></ul><h2>Night of the Werehog</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/1990291-ghosty.jpg\" data-ref-id=\"1300-1990291\" data-size=\"small\" data-ratio=\"0.5625\" data-width=\"848\" data-embed-type=\"image\" style=\"width: 848px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/1990291-ghosty.jpg\" data-ref-id=\"1300-1990291\"><img alt=\" It's a g-g-g-ghost!\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/1990291-ghosty.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/1990291-ghosty.jpg 848w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/1990291-ghosty.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/1990291-ghosty.jpg 320w\"><noscript><img alt=\" It's a g-g-g-ghost!\" src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/1990291-ghosty.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/1990291-ghosty.jpg 848w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/1990291-ghosty.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/1990291-ghosty.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></noscript></a><figcaption> It's a g-g-g-ghost!</figcaption></figure><p>Near the launch of Sonic Unleashed, Sega celebrated the launch of \"Sega Sammy Visual Entertainment\", an animation studio opened not only to create high-quality CGI for Sega games, but to produce feature-length movies. In addition to animating all of the CGI for <i>Sonic Unleashed</i>, Sega Sammy V.E. produced an 11 minute short film titled \"<i>SONIC: NIGHT OF THE WEREHOG</i>\". In it, Sonic and Chip are caught in a rainstorm and take shelter in what looks to be an old abandoned mansion.</p><p>Unknown to them, a trio of ghosts haunt its halls - two of the specters are armed with cameras and compete for the affection of a lady ghost by snapping photos of their victim's frightened expressions, which she finds amusing. Though Chip is easily scared and makes for easy pickings by the ghosts, as they move in and attempt to scare Sonic, the ghosts are surprised when the storm breaks to reveal a full moon - causing Sonic to transform in to the snarling Werehog. Undeterred, their efforts to humiliate Sonic eventually devolve in to a knock-down drag out fight for supremacy. The two photographer ghosts from <i>Night of the Werehog</i> actually make cameo appearances in Sonic Unleashed, in the side-missions \"Tower Terror\" and \"Fright Fight\". In 2010, \"Sega Sammy Visual Entertainment\" was renamed to \"Marza Animation Planet\", where they underwent their first feature-length movie project: a CGI adaptation of the anime \"Space Pirate Captain Harlock\".</p><h2>Trivia</h2><ul><li>The longest level in Sonic Unleashed clocks in at over 16 square miles.</li><li>Early builds of the game called all the levels their real-world equivalents. For example, Apotos was originally listed as \"<i>Mykonos, Greece</i>\".</li></ul><ul><li>The Japanese versions of <i>Sonic Unleashed</i> for PS3/360 is called \"<i>Sonic World Adventure</i>\". The versions are nearly identical, except for one change: Mazuri's level, \"Savannah Citadel\" is renamed to \"Clay Castle\".</li></ul><ul><li>On the North American box for the Xbox 360 version of <i>Sonic Unleashed</i>, an icon is listed for \"Leaderboards\". Sonic Unleashed contains no leaderboards, and all other versions of the game replace this icon with one for \"Content Download\".</li></ul><ul><li>The music for \"Savannah Citadel\" during the day is actually a remix of a tune from <a href=\"/sonic-the-hedgehog/3030-2465/\" data-ref-id=\"3030-2465\">Sonic the Hedgehog</a> on the Master System used during the credits sequence.</li></ul><ul><li>Similarly, the main orchestral song titled \"The World Adventure\" contains numerous similarities to the music used for Angel Island Zone in <a href=\"/sonic-the-hedgehog-3/3030-4628/\" data-ref-id=\"3030-4628\">Sonic the Hedgehog 3</a>.</li></ul><ul><li>In the \"Town\" for the final location in the game (Eggmanland), players can find and talk to three of Dr. Eggman's Guard Robots, the Model Numbers of which are references to various Sonic games throughout the years: <i>EF-MD1991</i>, <i>EF-DC1998</i> and <i>EF-XB2006</i>. EF-MD1991 is a reference to the release of Sonic the Hedgehog on the Mega Drive in 1991, EF-DC1998 being a reference to the release of <a href=\"/sonic-adventure/3030-7852/\" data-ref-id=\"3030-7852\">Sonic Adventure</a> on the Sega Dreamcast in 1998, and EF-XB2006 referencing <a href=\"/sonic-the-hedgehog/3030-20584/\" data-ref-id=\"3030-20584\">SONIC the Hedgehog</a> on the Xbox 360/PS3 in 2006.</li></ul><ul><li>Once players talk to the three Guard Robots in Eggmanland, their character profiles are added to the game's Encyclopedia. EF-XB2006's character profile describes him as \"lacking real world experience\", likely a reference to <a href=\"/sonic-the-hedgehog/3030-20584/\" data-ref-id=\"3030-20584\">SONIC the Hedgehog</a> (2006)'s extremely poor critical reception. In similar fashion, EF-DC1998's description says that he was \"Once a model mainstay of the Egg Fighter Force\" but he has grown tired of working and now plays hookie to avoid his duties. This is potentially a reference to the fact that, prior to <i> </i>Sonic Unleashed, most 3D Sonic games were heavily based off of the ground work established by <a href=\"/sonic-adventure/3030-7852/\" data-ref-id=\"3030-7852\">Sonic Adventure</a> in 1998.</li></ul><ul><li><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/5/58947/1361849-sonicunleasheddreamcast.png\" data-ref-id=\"1300-1361849\" data-size=\"small\" data-ratio=\"0.5625\" data-width=\"1280\" data-embed-type=\"image\" style=\"width: 1280px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/5/58947/1361849-sonicunleasheddreamcast.png\" data-ref-id=\"1300-1361849\"><img alt=\"Dr. Eggman with his Dreamcast\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_small/5/58947/1361849-sonicunleasheddreamcast.png\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/5/58947/1361849-sonicunleasheddreamcast.png 1280w, https://www.giantbomb.com/a/uploads/scale_super/5/58947/1361849-sonicunleasheddreamcast.png 960w, https://www.giantbomb.com/a/uploads/scale_medium/5/58947/1361849-sonicunleasheddreamcast.png 480w, https://www.giantbomb.com/a/uploads/scale_small/5/58947/1361849-sonicunleasheddreamcast.png 320w\"><noscript><img alt=\"Dr. Eggman with his Dreamcast\" src=\"https://www.giantbomb.com/a/uploads/scale_small/5/58947/1361849-sonicunleasheddreamcast.png\" srcset=\"https://www.giantbomb.com/a/uploads/original/5/58947/1361849-sonicunleasheddreamcast.png 1280w, https://www.giantbomb.com/a/uploads/scale_super/5/58947/1361849-sonicunleasheddreamcast.png 960w, https://www.giantbomb.com/a/uploads/scale_medium/5/58947/1361849-sonicunleasheddreamcast.png 480w, https://www.giantbomb.com/a/uploads/scale_small/5/58947/1361849-sonicunleasheddreamcast.png 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></noscript></a><figcaption>Dr. Eggman with his Dreamcast</figcaption></figure> Though never visible for more than a couple seconds at a time, it would appear that Dr. Eggman keeps a <a href=\"/dreamcast/3045-37/\" data-ref-id=\"3045-37\">Dreamcast</a> by his side wherever he goes, as any time you're afforded the ability to peek inside of his Eggmobile, it's always sitting next to him. Viewing the image in HD, it would appear he also carries two games with him: A never-released Sega Dreamcast version of <a href=\"/nights-journey-of-dreams/3030-4161/\" data-ref-id=\"3030-4161\">NiGHTS: Journey of Dreams</a> and a game apparently titled \"Eggman Adventure\", a parody of <a href=\"/sonic-adventure/3030-7852/\" data-ref-id=\"3030-7852\">Sonic Adventure</a>.</li></ul>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-20953",
+      "id": 20953,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/1/13158/962445-gb.png",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/1/13158/962445-gb.png",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/1/13158/962445-gb.png",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/1/13158/962445-gb.png",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/1/13158/962445-gb.png",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/1/13158/962445-gb.png",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/1/13158/962445-gb.png",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/1/13158/962445-gb.png",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/1/13158/962445-gb.png",
+        "image_tags": "All Images,Box Art"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 414
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:360%20Screenshots",
+          "name": "360 Screenshots",
+          "total": 31
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:Artwork",
+          "name": "Artwork",
+          "total": 3
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:Box%20Art",
+          "name": "Box Art",
+          "total": 13
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:Concept%20Art",
+          "name": "Concept Art",
+          "total": 6
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:PS3%20Screenshots",
+          "name": "PS3 Screenshots",
+          "total": 15
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 284
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:Xbox%20360%20Screenshots",
+          "name": "Xbox 360 Screenshots",
+          "total": 124
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20953/?filter=image_tag:XMB%20Art",
+          "name": "XMB Art",
+          "total": 1
+        }
+      ],
+      "name": "Sonic Unleashed",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-29/",
+          "id": 29,
+          "name": "ESRB: E10+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-18/",
+          "id": 18,
+          "name": "PEGI: 7+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-25/",
+          "id": 25,
+          "name": "CERO: A"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-14/",
+          "id": 14,
+          "name": "OFLC: G"
+        }
+      ],
+      "original_release_date": "2008-11-14",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-19/",
+          "id": 19,
+          "name": "PlayStation 2",
+          "site_detail_url": "https://www.giantbomb.com/playstation-2/3045-19/",
+          "abbreviation": "PS2"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-20/",
+          "id": 20,
+          "name": "Xbox 360",
+          "site_detail_url": "https://www.giantbomb.com/xbox-360/3045-20/",
+          "abbreviation": "X360"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-35/",
+          "id": 35,
+          "name": "PlayStation 3",
+          "site_detail_url": "https://www.giantbomb.com/playstation-3/3045-35/",
+          "abbreviation": "PS3"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-36/",
+          "id": 36,
+          "name": "Wii",
+          "site_detail_url": "https://www.giantbomb.com/wii/3045-36/",
+          "abbreviation": "Wii"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-88/",
+          "id": 88,
+          "name": "PlayStation Network (PS3)",
+          "site_detail_url": "https://www.giantbomb.com/playstation-network-ps3/3045-88/",
+          "abbreviation": "PS3N"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-unleashed/3030-20953/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": "Sonic 2006\n Sonic the Hedgehog 2006",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-20584/",
+      "date_added": "2008-05-16 15:42:47",
+      "date_last_updated": "2024-09-15 13:34:43",
+      "deck": "Sonic the Hedgehog debuts on the Xbox 360 and Playstation 3 in this realism-focused former-reboot.",
+      "description": "<h2>Overview</h2><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/270/374120-929717_20060804_screen026.jpg\" data-ref-id=\"1300-374120\" data-size=\"small\" data-ratio=\"0.5625\" data-width=\"1024\" data-embed-type=\"image\" style=\"width: 1024px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/0/270/374120-929717_20060804_screen026.jpg\" data-ref-id=\"1300-374120\"><img alt=\"A new beginning.\" src=\"https://www.giantbomb.com/a/uploads/scale_small/0/270/374120-929717_20060804_screen026.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/270/374120-929717_20060804_screen026.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_super/0/270/374120-929717_20060804_screen026.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/270/374120-929717_20060804_screen026.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/0/270/374120-929717_20060804_screen026.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></a><figcaption>A new beginning.</figcaption></figure><p>Sonic's first title for the <a href=\"/xbox-360/3045-20/\" data-ref-id=\"3045-20\">Xbox 360</a> and <a href=\"/playstation-3/3045-35/\" data-ref-id=\"3045-35\">Playstation 3 </a>was supposed to be a new beginning for the franchise. Originally billed as a reboot for the series, the primary design goal for the game was to create a \"realistic\" Sonic game -- complete with a full-on <a href=\"//www.giantbomb.com/daynight-cycle/3015-92/\" data-ref-id=\"3015-92\">day/night cycle</a>, physics-centric gameplay, and a huge world to explore. The game that ended up on store shelves was radically different: essentially another game broken out of the <a href=\"/sonic-adventure/3030-7852/\" data-ref-id=\"3030-7852\">Sonic Adventure</a> gameplay mold, it contained unaltered game elements and concepts largely dating all the way back to 1999.</p><p>As per the formula established by Sonic Adventure, Sonic the Hedgehog (2006) is broken up in to multiple storylines: one for hero <a href=\"/sonic-the-hedgehog/3005-73/\" data-ref-id=\"3005-73\">Sonic the Hedgehog</a>, another for rival <a href=\"/shadow-the-hedgehog/3005-811/\" data-ref-id=\"3005-811\">Shadow the Hedgehog</a>, and a third story for the newcomer <a href=\"/silver-the-hedgehog/3005-1969/\" data-ref-id=\"3005-1969\">Silver the Hedgehog</a>. Though each character has their own plot threads, paths frequently cross and storylines intersect. Like <a href=\"/sonic-adventure-2/3030-19060/\" data-ref-id=\"3030-19060\">Sonic Adventure 2</a>, each of the three characters' campaigns does not represent just a single playable character, but a team of characters. For example, throughout the course of Sonic's story, one can expect to play portions of certain stages as <a href=\"/tails/3005-45/\" data-ref-id=\"3005-45\">Tails</a>, or <a href=\"/knuckles/3005-204/\" data-ref-id=\"3005-204\">Knuckles</a>. Likewise, players who choose Silver will at times be required to play as <a href=\"/blaze-the-cat/3005-2200/\" data-ref-id=\"3005-2200\">Blaze the Cat</a> and <a href=\"/amy-rose/3005-948/\" data-ref-id=\"3005-948\">Amy Rose</a>, and lastly, Shadow teams up with <a href=\"/rouge-the-bat/3005-2366/\" data-ref-id=\"3005-2366\">Rouge the Bat</a> and <a href=\"/e-123-omega/3005-4068/\" data-ref-id=\"3005-4068\">E-123 Omega</a> from <a href=\"/sonic-heroes/3030-9523/\" data-ref-id=\"3030-9523\">Sonic Heroes</a>. Each character has abilities unique to them and can differ greatly from Sonic in terms of play style.</p><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/12968/342686-scsh300223.jpg\" data-ref-id=\"1300-342686\" data-size=\"medium\" data-ratio=\"0.56338028169014\" data-width=\"852\" data-embed-type=\"image\" style=\"width: 852px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/1/12968/342686-scsh300223.jpg\" data-ref-id=\"1300-342686\"><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/1/12968/342686-scsh300223.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/12968/342686-scsh300223.jpg 852w, https://www.giantbomb.com/a/uploads/scale_medium/1/12968/342686-scsh300223.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></a></figure><p>The game is broken up in to two major modes: free-roaming \"Town Stages\" and more goal-oriented \"Action Stages\". A typical scenario involves exploring a Town Stage in order to find a way to access the next Action Stage, and once the level is complete, Sonic is taken back to the Town Stage to repeat the process. Town Stages contain human <a href=\"/non-player-character/3015-967/\" data-ref-id=\"3015-967\">NPCs</a>, which can offer hints on how to find the next Action Stage, or offer side missions to complete for money. A handful of shops exist around the game world's as well, which will sell upgrades that unlock new abilities.</p><p>New to the game is the \"Action Gauge\": a meter that determines how much of a special ability each character can use. When the gauge depletes, the special ability is unavailable until it recharges. For example, Silver the Hedgehog can only use his psychokinesis until the action gauge is empty.</p><p>Although Sonic's action gauge is always on-screen (just as it is for other characters) he possesses no abilities that deplete the action gauge - except for when he is carrying <a href=\"//www.giantbomb.com/princess-elise/3005-15639/\" data-ref-id=\"3005-15639\">Princess Elise</a>, where it's used for a protective shield ability.</p><h2>Story</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg\" data-ref-id=\"1300-219280\" data-size=\"medium\" data-ratio=\"0.5625\" data-width=\"1280\" data-embed-type=\"image\" style=\"width: 1280px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg\" data-ref-id=\"1300-219280\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg 1280w, https://www.giantbomb.com/a/uploads/scale_super/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg 480w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg 1280w, https://www.giantbomb.com/a/uploads/scale_super/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/5892/219280-sonic_the_hedgehog_ps3screenshots2769sonic_movie03.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></noscript></a></figure><p>In Soleanna, the City of Water, its people are holding a celebration marked by the lighting of a giant torch called the \"Sun of Soleanna\". During a fireworks display right at the ceremony's crescendo, Doctor Eggman launches a missile attack on the celebration, and uses the ensuing commotion to swoop down and attempt to kidnap the only surviving member of royalty: <a href=\"../../princess-elise/94-15639/\" rel=\"nofollow \">Princess Elise</a>. Eggman knows that contained inside of Princess Elise is a dark power known as \"The Flames of Disaster\", and he wants to use this power combined with the energy of the Chaos Emeralds to fuel \"Solaris\", a time machine of his own invention. With time travel firmly in his grasp, nothing would be able to stop Eggman from ruling the world.</p><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/3/32127/2182517-sonic_carrying_hooman.jpg\" data-ref-id=\"1300-2182517\" data-size=\"medium\" data-ratio=\"0.5625\" data-width=\"640\" data-embed-type=\"image\" style=\"width: 640px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/3/32127/2182517-sonic_carrying_hooman.jpg\" data-ref-id=\"1300-2182517\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/bundles/phoenixsite/images/core/loose/img_broken.png\" data-srcset=\"https://www.giantbomb.com/a/bundles/phoenixsite/images/core/loose/img_broken.png 640w, https://www.giantbomb.com/a/bundles/phoenixsite/images/core/loose/img_broken.png 480w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/bundles/phoenixsite/images/core/loose/img_broken.png\" srcset=\"https://www.giantbomb.com/a/bundles/phoenixsite/images/core/loose/img_broken.png 640w, https://www.giantbomb.com/a/bundles/phoenixsite/images/core/loose/img_broken.png 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></noscript></a></figure><p>Right on cue, Sonic the Hedgehog shows up to rescue the Princess. Unfortunately, a second ambush catches Sonic off guard, and he ultimately loses the Princess to the Doctor.</p><p>Watching this spectacle from the shadows is Silver the Hedgehog, who was sent from the future to kill Sonic, believing him to be the \"Iblis Trigger\". In the future, the world is in ruins caused by a destructive, sentient flame called \"Iblis\". Silver was brought to the past by a mysterious being called \"<a href=\"/mephiles-the-dark/3005-6830/\" data-ref-id=\"3005-6830\">Mephiles</a>\" who has the power to travel through time. Mephiles informed Silver that it was Sonic who unleashed Iblis and is therefore the one responsible for destroying the world. If Sonic is killed in the past, Iblis will never be unleashed, and the future will be saved.</p><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg\" data-ref-id=\"1300-219306\" data-size=\"medium\" data-ratio=\"0.5625\" data-width=\"1280\" data-embed-type=\"image\" style=\"width: 1280px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg\" data-ref-id=\"1300-219306\"><img alt=\"Silver the Hedgehog.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg 1280w, https://www.giantbomb.com/a/uploads/scale_super/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg 480w\"><noscript><img alt=\"Silver the Hedgehog.\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg 1280w, https://www.giantbomb.com/a/uploads/scale_super/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/5892/219306-sonic_the_hedgehog_ps3screenshots2770sonic_movie04.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></noscript></a><figcaption>Silver the Hedgehog.</figcaption></figure><p>Unknown to Silver, Mephiles is actually an evil entity who was supposed to be sealed inside the Scepter of Darkness centuries before Silver's time. Mephiles was accidentally released by Shadow the Hedgehog when he and Rouge the Bat attempted to steal the scepter from Dr. Eggman. Much to Shadow's confusion, Mephiles somehow seems to know who Shadow is, as if they had a previous encounter - though this was Shadow's first meeting with Mephiles. After being freed, Mephiles banishes both Shadow and Rouge to the dystopian future from where Silver originates.</p><p>Now Sonic must save Elise, Silver must kill Sonic, and Shadow has to figure out a way back to his own time!</p><h2>Action Stages</h2><ul><li>Wave Ocean *</li><li>Dusty Desert *</li><li>White Acropolis *</li><li>Crisis City</li><li>Flame Core</li><li>Radical Train</li><li>Tropical Jungle</li><li>Kingdom Valley *</li><li>Aquatic Base *</li><li>End of the World</li></ul><p>* Available in Multiplayer.</p><h2>Soundtrack</h2><p>Sonic the Hedgehog's soundtrack was composed by <a href=\"/mariko-nanba/3040-91807/\" data-ref-id=\"3040-91807\">Mariko Nanba</a>, <a href=\"/tomoya-ohtani/3040-40721/\" data-ref-id=\"3040-40721\">Tomoya Ohtani</a>, Hideaki Kobayashi, Tai-Hey, and <a href=\"/jun-senoue/3040-38321/\" data-ref-id=\"3040-38321\">Jun Senoue</a>, and was overseen by <a href=\"/masato-nakamura/3040-16805/\" data-ref-id=\"3040-16805\">Masato Nakamura</a>, the original composer for the Sega Genesis games <a href=\"/sonic-the-hedgehog/3030-2465/\" data-ref-id=\"3030-2465\">Sonic the Hedgehog</a> and <a href=\"/sonic-the-hedgehog-2/3030-1662/\" data-ref-id=\"3030-1662\">Sonic the Hedgehog 2</a>. The game contains five vocal songs:</p><ul><li>\"His World - Theme of Sonic the Hedgehog\" by Tomoya Ohtani, Ali Tabatabaee, and <a href=\"/johnny-gioeli/3040-74749/\" data-ref-id=\"3040-74749\">Johnny Gioeli</a> of the band <a href=\"/crush-40/3040-94941/\" data-ref-id=\"3040-94941\">Crush 40</a></li><li>\"Dreams of Absolution - Theme of Silver the Hedgehog\" by Mariko Nanba, Lee Brotherton and The Remix Factory</li><li>\"All Hail Shadow - Theme of Shadow the Hedgehog\" by Jun Senoue, Mike Szuter and Johnny Gioeli of the band Crush 40</li><li>\"My Destiny - Theme of Princess Elise\" by Mariko Nanba, Candie Y, and Donna De Lory</li><li>\"Sweet Dream - AKON '06 Mix\" by Dreams Come True and AKON</li></ul><h2>Development History</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/752464-929717_20050908_screen001.jpg\" data-ref-id=\"1300-752464\" data-size=\"medium\" data-ratio=\"0.5625\" data-width=\"1024\" data-embed-type=\"image\" style=\"width: 1024px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/752464-929717_20050908_screen001.jpg\" data-ref-id=\"1300-752464\"><img alt=\"The first teaser trailer for ''Sonic the Hedgehog''.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/1486/752464-929717_20050908_screen001.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/752464-929717_20050908_screen001.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_super/0/1486/752464-929717_20050908_screen001.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/752464-929717_20050908_screen001.jpg 480w\"><noscript><img alt=\"The first teaser trailer for ''Sonic the Hedgehog''.\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/1486/752464-929717_20050908_screen001.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/752464-929717_20050908_screen001.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_super/0/1486/752464-929717_20050908_screen001.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/752464-929717_20050908_screen001.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></noscript></a><figcaption>The first teaser trailer for ''Sonic the Hedgehog''.</figcaption></figure><p>The game was first unveiled behind closed doors to select members of the press at <a href=\"/e3-2005/3015-3437/\" data-ref-id=\"3015-3437\">E3</a> in May 2005. Shown along side a number of other <a href=\"/tech-demo/3015-2305/\" data-ref-id=\"3015-2305\">tech demos </a>Sega created for Microsoft's Xbox 360 console, the \"Hedgehog\" tech demo featured a real-time animated scene of Sonic racing through miles of forest as robots closed in around him. After easily outrunning the robots, Sonic found himself at the ruins of an old castle, where the demonstrator took control to showcase a real-time physics engine. By pressing a button, the demonstrator would throw out a container which would burst on impact, scattering golden rings around the dilapidated environment. The animation resumed, with Sonic being chased out of the castle by the squad of robots who had been hunting him. Now outside, an airship loomed overhead. The ship's cargo doors opened, and hundreds of hunter robots poured out, completely surrounding Sonic on all sides. Having nowhere to escape to, the robots all simultaneously open fire on the blue hedgehog, and the hail of gunfire presumably leaves Sonic for dead. However, from the smoke rose the now-transformed Super Sonic. Super Sonic flies forward at high speed to meet the robot army head on - the tech demo animation ending right before we see the final result.</p><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/752462-929717_20050908_screen003.jpg\" data-ref-id=\"1300-752462\" data-size=\"medium\" data-ratio=\"0.5625\" data-width=\"1024\" data-embed-type=\"image\" style=\"width: 1024px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/752462-929717_20050908_screen003.jpg\" data-ref-id=\"1300-752462\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/1486/752462-929717_20050908_screen003.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/752462-929717_20050908_screen003.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_super/0/1486/752462-929717_20050908_screen003.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/752462-929717_20050908_screen003.jpg 480w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_medium/0/1486/752462-929717_20050908_screen003.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/752462-929717_20050908_screen003.jpg 1024w, https://www.giantbomb.com/a/uploads/scale_super/0/1486/752462-929717_20050908_screen003.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/752462-929717_20050908_screen003.jpg 480w\" sizes=\"(max-width: 480px) 100vw, 480px\" data-width=\"480\"></noscript></a></figure><p>Despite being played exclusively for the press in secret, cell phone video footage of the tech demo reel was leaked on to the internet within hours of being shown. The game was officially announced on September 9th, 2005 <a href=\"/sonic-team/3010-781/\" data-ref-id=\"3010-781\">by current President of Sonic Team,</a> <a href=\"../../yuji-naka/72-33662/\" rel=\"nofollow \">Yuji Naka</a>, who stated that they would be treating this game as if it were the original <a href=\"/sonic-the-hedgehog/3030-2465/\" data-ref-id=\"3030-2465\">Sonic the Hedgehog </a>on the Sega Genesis - fully committing themselves to rebooting Sonic's universe. The game was to be a new beginning for the franchise, with particular focus being paid to a specific goal: \"What if Sonic the Hedgehog existed in the real world?\" When officially announced, the same animated scene from the behind-closed-doors demonstration was shown, minus the interactive ring physics demo. Instead, a brief demonstration of the actual game itself was revealed, showing a very early version of the level known as \"Kingdom Valley\". The highlight of the gameplay demonstration was the game's lighting engine, which self-shadowed everything in the environment. This was to fuel the game's day/night cycle , a first for a Sonic title. All of this would be aimed to celebrate Sonic's 15th Anniversary in 2006.</p><p>Not long after that point, Yuji Naka announced his resignation from both Sonic Team and Sega, departing the company after nearly two decades of employment, in order to start an independent studio, <a href=\"/prope-ltd/3010-6481/\" data-ref-id=\"3010-6481\">PROPE</a>. Meanwhile, Nintendo chose Sonic Team as one of the very first third party developers to get <a href=\"/wii/3045-36/\" data-ref-id=\"3045-36\">Wii</a> Development kits - then still codenamed the \"Nintendo Revolution\". Previously, Sega had planned to release Sonic 2006 on all three platforms, expecting the \"Revolution\" to be comparable to the Xbox 360 and Playstation 3 in terms of technology. When shown the Wii Remote and the level of graphical horsepower in the Wii, Sonic 2006 Game Director <a href=\"/yojiro-ogawa/3040-40732/\" data-ref-id=\"3040-40732\">Yojiro Ogawa </a>decided they would have to make a completely new Sonic game to specifically fit the Wii hardware. To accomplish this task, he split the Sonic 2006 development team, taking half with him to go create <a href=\"/sonic-and-the-secret-rings/3030-2512/\" data-ref-id=\"3030-2512\">Sonic &amp; the Secret Rings </a>for Nintendo's platform. Now working at half-capacity on an ambitious game for unfamiliar next-generation hardware, Sonic Team struggled towards Sonic 2006's impending Holiday season deadline, and was reportedly so behind schedule that many Quality Assurance Tester bug reports had to be ignored in order to get the game out on time.</p><h2>Trivia</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/791564-sonic_arch02.jpg\" data-ref-id=\"1300-791564\" data-size=\"small\" data-ratio=\"0.5625\" data-width=\"1600\" data-embed-type=\"image\" style=\"width: 1600px\"><a class=\"fluid-height\" style=\"padding-bottom:56.3%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/791564-sonic_arch02.jpg\" data-ref-id=\"1300-791564\"><img alt=\"Kingdom Valley with the scrapped day/night cycle.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/791564-sonic_arch02.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/791564-sonic_arch02.jpg 1600w, https://www.giantbomb.com/a/uploads/scale_super/0/1486/791564-sonic_arch02.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/791564-sonic_arch02.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/791564-sonic_arch02.jpg 320w\"><noscript><img alt=\"Kingdom Valley with the scrapped day/night cycle.\" src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/791564-sonic_arch02.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/791564-sonic_arch02.jpg 1600w, https://www.giantbomb.com/a/uploads/scale_super/0/1486/791564-sonic_arch02.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/791564-sonic_arch02.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/791564-sonic_arch02.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></noscript></a><figcaption>Kingdom Valley with the scrapped day/night cycle.</figcaption></figure><ul><li>Despite being a focal point of the original gameplay demonstration, the game's day/night cycle was removed shortly after the game was unveiled.</li><li>A number of online multiplayer modes were at one point planned; Time Trial, Ring Race, and most cryptically, \"Quiz\". The final version of the game has no online multiplayer.</li><li>Viewing the game's main executable in a hex editor reveals a bevvy of cut content and features, including planned (but never released) Downloadable Content like \"Super Hard Mode\", additional Xbox 360 icon sets, dashboard themes, a real-time version of the original tech demo animation, and music packs for every game spanning Sonic's 15 year history.</li><li><figure data-ref-id=\"1300-2474902\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/2474902-1846219-items.jpg\" data-size=\"small\" data-align=\"right\" data-ratio=\"1\" data-width=\"256\" data-embed-type=\"image\" style=\"width: 256px\"><a class=\"fluid-height\" style=\"padding-bottom:100.0%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/2474902-1846219-items.jpg\" data-ref-id=\"1300-2474902\"><img alt=\"Most of these items were intended to appear either on the map or in Sonic's inventory, but very few are used.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 256px) 100vw, 256px\" data-width=\"256\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/0/1486/2474902-1846219-items.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/2474902-1846219-items.jpg 256w\"><noscript><img alt=\"Most of these items were intended to appear either on the map or in Sonic's inventory, but very few are used.\" src=\"https://www.giantbomb.com/a/uploads/original/0/1486/2474902-1846219-items.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/2474902-1846219-items.jpg 256w\" sizes=\"(max-width: 256px) 100vw, 256px\" data-width=\"256\"></noscript></a><figcaption>Most of these items were intended to appear either on the map or in Sonic's inventory, but very few are used.</figcaption></figure> Also cut were items to buy from the shop: A \"Speed Booster\" item for Silver that increased his top speed, and for Sonic, a special \"Rainbow Gem\" equip that possibly allowed him to transform in to Super Sonic at will, like he could in the old Sega Genesis Sonic games. At one point, extra <a href=\"/1-up/3055-77/\" data-ref-id=\"3055-77\">1ups</a> could also be purchased from shops.</li><li>Perhaps the biggest content cut came in the form of extra missions for each playable character in the game - Sonic, Tails, Knuckles, Silver, Amy, Blaze, Shadow, Omega, and Rouge. However, listed among these names was a heretofore unseen secret tenth playable character: <a href=\"/metal-sonic/3005-2273/\" data-ref-id=\"3005-2273\">Metal Sonic</a>, Sonic's long-time robotic doppelganger which originally debuted in <a href=\"/sonic-cd/3030-14433/\" data-ref-id=\"3030-14433\">Sonic CD</a>. Curiously, Metal Sonic is not referenced anywhere else in the game, and no data for him exists anywhere else on the disc - he is only referenced in this on-disc DLC listing.</li><li>In addition, the game was slated to feature alternate level objectives, similar to <a href=\"/sonic-adventure-2/3030-19060/\" data-ref-id=\"3030-19060\">Sonic Adventure 2</a>. Unused mission description text exists tasking the player to get to the goal ring within a specific time limit, finding a newly re-located goal ring, collecting a specific amount of rings, defeating all the enemies, and clearing the mini-game.</li><li>More Level Objective text exists, possibly relating to the game's cut multiplayer modes: \"Get to the goal ring before the ghost\" and \"Get to the goal ring before your rival\" - Ghost possibly a reference to time trial ghosts, a feature often seen in racing games. However, no such ghost feature or mode exists in the final release.</li><li>The Tokyo Game Show 2006 trailer for the game showcases a build of Sonic the Hedgehog (2006) that is somewhat different from the final release. There are a large number of additional visual effects and complex animations present in the TGS 2006 trailer that simply do not exist in the final retail version of the game.</li><li>Even though customizing Sonic's abilities was one of the game's selling points, the final retail game features almost no customization at all. Most ability upgrades are required in order to finish the game, and while the player can purchase special gems near the end of Sonic's story, they cannot be \"customized\" in any way shape or form - once equipped, the player has them forever.</li><li>The instruction manual for Sonic the Hedgehog (2006) contains a number of inaccuracies that do not accurately reflect the final game. For example: It describes the possibility of leveling up abilities equipped to the action gauge up to three levels of \"maturity\". The action gauge is never used like this by any character in the game, and unless he's carrying Princess Elise, Sonic's action gauge is never used for anything.</li><li>The manual also makes reference to a green shield power-up (similar to one seen in past Sonic games). No shield power is ever acquired from item pickups, nor is any green shield power-up ever accessible.</li><li>In addition, the manual also mentions that Tails and Omega can only fly until their \"Flight Gauge\" depletes. No flight gauge is ever visible, and Omega cannot fly - only hover.</li><li>Even prior to attaining it, the text for the Xbox 360 <a href=\"/achievements/3015-29/\" data-ref-id=\"3015-29\">achievement</a> \"<a href=\"../../achievements/nights-of-kronos/96045/\" rel=\"nofollow \">Nights of Kronos</a>\" suggests there is an alternate ending sequence to the game. (The achievement writes: \"Unlock the complete ending to the last hidden story.\") Meeting the requirements to get the achievement (S-Rank the entire Last Episode) does not actually change anything about the ending.</li><li>Early design documents state that Silver's original name was \"Venice\" and Princess Elise's name was at one point \"Oliga\".</li><li><figure data-ref-id=\"1300-732351\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/732351-madonna.jpg\" data-size=\"small\" data-align=\"right\" data-ratio=\"0.73613766730402\" data-width=\"523\" data-embed-type=\"image\" style=\"width: 523px\"><a class=\"fluid-height\" style=\"padding-bottom:73.6%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/732351-madonna.jpg\" data-ref-id=\"1300-732351\"><img alt=\"Early Sonic 1 concept art for the lost \"><noscript><img alt=\"Early Sonic 1 concept art for the lost \"></noscript></a><figcaption>Early Sonic 1 concept art for the lost \"Madonna\" character. </figcaption></figure> Princess Elise and her role as a human \"damsel in distress\" is similar to a scrapped concept for the original <a href=\"/sonic-the-hedgehog/3030-2465/\" data-ref-id=\"3030-2465\">Sonic the Hedgehog (1991)</a> on Sega Genesis, where Sonic was tasked with rescuing a love interest named Madonna.</li><li>During Shadow's story, the Scepter of Darkness is mistakenly referred to as the \"Book of Darkness\" in the subtitles.</li><li>One of the very first leaked images of this game purported it was set to release on the Xbox 360, Playstation 3, and <a href=\"/pc/3045-94/\" data-ref-id=\"3045-94\">Personal Computer</a>. This port was even teased in the back of the manual for the PC version of <a href=\"/sonic-riders/3030-15802/\" data-ref-id=\"3030-15802\">Sonic Riders</a>, and Amazon accepted pre-orders for it until eventually the listing was removed, presumably after the port was canceled.</li><li><figure data-ref-id=\"1300-2128817\" data-img-src=\"https://static.giantbomb.com/uploads/original/0/1486/2128817-ozkurt_sonic.jpg\" data-size=\"small\" data-align=\"right\" data-ratio=\"1.0291139240506\" data-width=\"1580\" data-embed-type=\"image\" style=\"width: 1580px\"><a class=\"fluid-height\" style=\"padding-bottom:102.9%\" href=\"https://static.giantbomb.com/uploads/original/0/1486/2128817-ozkurt_sonic.jpg\" data-ref-id=\"1300-2128817\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 621px) 100vw, 621px\" data-width=\"621\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/2128817-ozkurt_sonic.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/2128817-ozkurt_sonic.jpg 1580w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/2128817-ozkurt_sonic.jpg 932w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/2128817-ozkurt_sonic.jpg 621w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_small/0/1486/2128817-ozkurt_sonic.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/0/1486/2128817-ozkurt_sonic.jpg 1580w, https://www.giantbomb.com/a/uploads/scale_medium/0/1486/2128817-ozkurt_sonic.jpg 932w, https://www.giantbomb.com/a/uploads/scale_small/0/1486/2128817-ozkurt_sonic.jpg 621w\" sizes=\"(max-width: 621px) 100vw, 621px\" data-width=\"621\"></noscript></a></figure> Early concept art released by Blur Studios depicts a fur shaded version of the Sonic the Hedgehog character, having a slightly more hairy appearance than normal. This was perhaps related to the vision of creating a more \"realistic\" Sonic title.</li><li>In August 2009, Sonic (2006) was made available as a downloadable title for Xbox 360, as one of the first titles available on <a href=\"/xbox-live-marketplace/3045-86/\" data-ref-id=\"3045-86\">Xbox Live Marketplace</a>'s <a href=\"/games-on-demand/3015-3251/\" data-ref-id=\"3015-3251\">Games on Demand </a>service. It was sold with a price of $19.99 US plus tax. The title was eventually de-listed from the service a year later, in an effort made by Sega to remove \"poorly rated Sonic titles\" from the marketplace.</li></ul>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-20584",
+      "id": 20584,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/8/87790/2090577-box_sth.png",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/8/87790/2090577-box_sth.png",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/8/87790/2090577-box_sth.png",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/8/87790/2090577-box_sth.png",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/8/87790/2090577-box_sth.png",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/8/87790/2090577-box_sth.png",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/8/87790/2090577-box_sth.png",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/8/87790/2090577-box_sth.png",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/8/87790/2090577-box_sth.png",
+        "image_tags": "All Images,Box Art"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20584/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 241
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20584/?filter=image_tag:Box%20Art",
+          "name": "Box Art",
+          "total": 14
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20584/?filter=image_tag:Concept%20Art",
+          "name": "Concept Art",
+          "total": 36
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20584/?filter=image_tag:E3%202006",
+          "name": "E3 2006",
+          "total": 1
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20584/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 189
+        }
+      ],
+      "name": "Sonic the Hedgehog",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-36/",
+          "id": 36,
+          "name": "PEGI: 12+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-29/",
+          "id": 29,
+          "name": "ESRB: E10+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-25/",
+          "id": 25,
+          "name": "CERO: A"
+        }
+      ],
+      "original_release_date": "2006-11-14",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-20/",
+          "id": 20,
+          "name": "Xbox 360",
+          "site_detail_url": "https://www.giantbomb.com/xbox-360/3045-20/",
+          "abbreviation": "X360"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-35/",
+          "id": 35,
+          "name": "PlayStation 3",
+          "site_detail_url": "https://www.giantbomb.com/playstation-3/3045-35/",
+          "abbreviation": "PS3"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-the-hedgehog/3030-20584/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": "Sonic & Sega All-Stars Racing: Transformed",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-38173/",
+      "date_added": "2012-04-30 08:28:16",
+      "date_last_updated": "2021-10-26 21:42:30",
+      "deck": "A sequel to the 2010 kart racer featuring Sega mascots driving vehicles that adapt to land, sea and air.",
+      "description": "<h2>Overview</h2><p>Sonic &amp; All-Stars Racing Transformed is a racing game developed by <a href=\"//www.giantbomb.com/sumo-digital-ltd/3010-3954/\" data-ref-id=\"3010-3954\">Sumo Digital</a> and published by <a href=\"//www.giantbomb.com/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a> for the <a href=\"//www.giantbomb.com/xbox-360/3045-20/\" data-ref-id=\"3045-20\">Xbox 360</a> and <a href=\"//www.giantbomb.com/playstation-3/3045-35/\" data-ref-id=\"3045-35\">PlayStation 3</a> on November 18, 2012. It was later released for the <a href=\"//www.giantbomb.com/wii-u/3045-139/\" data-ref-id=\"3045-139\">Wii U</a> (as a <a href=\"//www.giantbomb.com/launch-titles/3015-238/\" data-ref-id=\"3015-238\">launch title</a> on November 22, 2012), <a href=\"//www.giantbomb.com/playstation-vita/3045-129/\" data-ref-id=\"3045-129\">PlayStation Vita</a> (on December 18, 2012), <a href=\"//www.giantbomb.com/pc/3045-94/\" data-ref-id=\"3045-94\">PC</a> (via <a href=\"//www.giantbomb.com/steam/3015-718/\" data-ref-id=\"3015-718\">Steam</a> on January 31, 2013), <a href=\"//www.giantbomb.com/nintendo-3ds/3045-117/\" data-ref-id=\"3045-117\">Nintendo 3DS</a> (on February 12, 2013), <a href=\"//www.giantbomb.com/iphone/3045-96/\" data-ref-id=\"3045-96\">iPhone</a>, <a href=\"/ipad/3045-121/\" data-ref-id=\"3045-121\">iPad</a> and <a href=\"//www.giantbomb.com/android/3045-123/\" data-ref-id=\"3045-123\">Android</a> (on January 2, 2014).</p><p>The sequel to <a href=\"//www.giantbomb.com/sonic-sega-all-stars-racing/3030-26657/\" data-ref-id=\"3030-26657\">Sonic &amp; Sega All-Stars Racing</a>, this Sega-themed racer adds a variety of new characters, levels, and gameplay mechanics (most notably the ability to transform into three different types of transportation: landcraft, watercraft, and aircraft). While the game adds new characters from previous Sega games (including <a href=\"//www.giantbomb.com/gilius-thunderhead/3005-1990/\" data-ref-id=\"3005-1990\">Gilius Thunderhead</a> from the <a href=\"//www.giantbomb.com/golden-axe/3025-251/\" data-ref-id=\"3025-251\">Golden Axe</a> series and <a href=\"//www.giantbomb.com/vyse/3005-2668/\" data-ref-id=\"3005-2668\">Vyse</a> from <a href=\"//www.giantbomb.com/skies-of-arcadia/3030-1609/\" data-ref-id=\"3030-1609\">Skies of Arcadia</a>), it also adds a variety of guest characters which vary depending on the game platform (with the exception of both <a href=\"//www.giantbomb.com/ralph/3005-23754/\" data-ref-id=\"3005-23754\">Ralph</a> from the <a href=\"http://en.wikipedia.org/wiki/Wreck-It_Ralph\" rel=\"nofollow \" data-ref-id=\"false\">Wreck-It Ralph</a> film and real-life <a href=\"//www.giantbomb.com/nascar/3025-509/\" data-ref-id=\"3025-509\">NASCAR</a> racer <a href=\"//www.giantbomb.com/danica-patrick/3005-23368/\" data-ref-id=\"3005-23368\">Danica Patrick</a>).</p><h2>Characters</h2><table><thead><tr><th>Racer</th><th>Franchise</th></tr></thead><tbody><tr><td>AGES</td><td><a href=\"/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a></td></tr><tr><td><a href=\"/aiai/3005-690/\" data-ref-id=\"3005-690\">AiAi</a></td><td><a href=\"/super-monkey-ball/3025-319/\" data-ref-id=\"3025-319\">Super Monkey Ball</a></td></tr><tr><td><a href=\"/alex-kidd/3005-42/\" data-ref-id=\"3005-42\">Alex Kidd</a></td><td><a href=\"/alex-kidd/3025-24/\" data-ref-id=\"3025-24\">Alex Kidd</a></td></tr><tr><td><a href=\"/amigo/3005-49/\" data-ref-id=\"3005-49\">Amigo</a></td><td><a href=\"/samba-de-amigo/3025-1483/\" data-ref-id=\"3025-1483\">Samba De Amigo</a></td></tr><tr><td><a href=\"/amy-rose/3005-948/\" data-ref-id=\"3005-948\">Amy Rose</a></td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td><a href=\"/avatar-support/3015-3874/\" data-ref-id=\"3015-3874\">Avatar</a> (Xbox 360 Exclusive)</td><td><a href=\"/xbox-360/3045-20/\" data-ref-id=\"3045-20\">Xbox 360</a></td></tr><tr><td><a href=\"/bd-joe/3005-12953/\" data-ref-id=\"3005-12953\">B.D. Joe</a></td><td><a href=\"/crazy-taxi/3025-118/\" data-ref-id=\"3025-118\">Crazy Taxi</a></td></tr><tr><td><a href=\"/beat/3005-848/\" data-ref-id=\"3005-848\">Beat</a></td><td><a href=\"/jet-set-radio/3025-376/\" data-ref-id=\"3025-376\">Jet Set Radio</a></td></tr><tr><td><a href=\"/danica-patrick/3005-23368/\" data-ref-id=\"3005-23368\">Danica Patrick</a></td><td><a href=\"/nascar/3025-509/\" data-ref-id=\"3025-509\">NASCAR</a></td></tr><tr><td><a href=\"/dr-robotnik/3005-293/\" data-ref-id=\"3005-293\">Dr. Eggman</a></td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td>Football Manager (PC Exclusive)</td><td><a href=\"/football-manager/3025-652/\" data-ref-id=\"3025-652\">Football Manager</a></td></tr><tr><td>General Winter (PC Exclusive)</td><td><a href=\"//www.giantbomb.com/company-of-heroes-2/3030-38224/\" data-ref-id=\"3030-38224\">Company of Heroes 2</a></td></tr><tr><td><a href=\"/gilius-thunderhead/3005-1990/\" data-ref-id=\"3005-1990\">Gilius Thunderhead</a></td><td><a href=\"/golden-axe/3025-251/\" data-ref-id=\"3025-251\">Golden Axe</a></td></tr><tr><td><a href=\"/gum/3005-853/\" data-ref-id=\"3005-853\">Gum</a></td><td><a href=\"/jet-set-radio/3025-376/\" data-ref-id=\"3025-376\">Jet Set Radio</a></td></tr><tr><td><a href=\"/joe-musashi/3005-362/\" data-ref-id=\"3005-362\">Joe Musashi</a></td><td><a href=\"/shinobi/3025-362/\" data-ref-id=\"3025-362\">Shinobi</a></td></tr><tr><td><a href=\"/knuckles/3005-204/\" data-ref-id=\"3005-204\">Knuckles</a></td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td><a href=\"/meemee/3005-2445/\" data-ref-id=\"3005-2445\">Mee Mee</a></td><td><a href=\"/super-monkey-ball/3025-319/\" data-ref-id=\"3025-319\">Super Monkey Ball</a></td></tr><tr><td><a href=\"/metal-sonic/3005-2273/\" data-ref-id=\"3005-2273\">Metal Sonic</a> (DLC, default on Wii U)</td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td><a href=\"/mii-support/3015-270/\" data-ref-id=\"3015-270\">Mii</a> (Wii U Exclusive)</td><td><a href=\"/nintendo/3010-90/\" data-ref-id=\"3010-90\">Nintendo</a></td></tr><tr><td><a href=\"/nights/3005-1319/\" data-ref-id=\"3005-1319\">NiGHTS</a></td><td><a href=\"/nights/3025-471/\" data-ref-id=\"3025-471\">Nights</a></td></tr><tr><td><a href=\"/pudding/3005-1614/\" data-ref-id=\"3005-1614\">Pudding</a></td><td><a href=\"/space-channel-5/3030-7466/\" data-ref-id=\"3030-7466\">Space Channel 5</a></td></tr><tr><td><a href=\"/reala/3005-3487/\" data-ref-id=\"3005-3487\">Reala</a></td><td><a href=\"/nights/3025-471/\" data-ref-id=\"3025-471\">Nights</a></td></tr><tr><td><a href=\"/ralph/3005-23754/\" data-ref-id=\"3005-23754\">Ralph</a></td><td><a href=\"/wreck-it-ralph/3030-38789/\" data-ref-id=\"3030-38789\">Wreck-It Ralph</a></td></tr><tr><td><a href=\"//www.giantbomb.com/ryo-hazuki/3005-673/\" data-ref-id=\"3005-673\">Ryo</a> (iOS, Android, and PC Exclusive) (DLC)</td><td><a href=\"//www.giantbomb.com/shenmue/3030-7812/\" data-ref-id=\"3030-7812\">Shenmue</a></td></tr><tr><td><a href=\"/shadow-the-hedgehog/3005-811/\" data-ref-id=\"3005-811\">Shadow the Hedgehog</a></td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td><a href=\"/shogun/3015-1418/\" data-ref-id=\"3015-1418\">Shogun</a> (PC Exclusive)</td><td><a href=\"/shogun-total-war/3030-8407/\" data-ref-id=\"3030-8407\">Shogun: Total War</a></td></tr><tr><td>Simon \"Honeydew\" Lane</td><td>The Yogscast</td></tr><tr><td><a href=\"/sonic-the-hedgehog/3005-73/\" data-ref-id=\"3005-73\">Sonic the Hedgehog</a></td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td><a href=\"/tails/3005-45/\" data-ref-id=\"3005-45\">Tails</a></td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td><a href=\"/spy/3005-488/\" data-ref-id=\"3005-488\">Spy</a>, <a href=\"/heavy/3005-484/\" data-ref-id=\"3005-484\">Heavy</a>, <a href=\"/pyro/3005-481/\" data-ref-id=\"3005-481\">Pyro</a> (PC Exclusive)</td><td><a href=\"/team-fortress-2/3030-18162/\" data-ref-id=\"3030-18162\">Team Fortress</a></td></tr><tr><td><a href=\"/ulala/3005-31/\" data-ref-id=\"3005-31\">Ulala</a></td><td><a href=\"/space-channel-5/3030-7466/\" data-ref-id=\"3030-7466\">Space Channel 5</a></td></tr><tr><td><a href=\"/vyse/3005-2668/\" data-ref-id=\"3005-2668\">Vyse</a></td><td><a href=\"/skies-of-arcadia/3025-789/\" data-ref-id=\"3025-789\">Skies of Arcadia</a></td></tr><tr><td>Willemus (PC Exclusive)</td><td><a href=\"//www.giantbomb.com/total-war-rome-ii/3030-38867/\" data-ref-id=\"3030-38867\">Total War: Rome II</a></td></tr></tbody></table><h2>Course List</h2><h3>Dragon Cup</h3><table><thead><tr><th>Course Name</th><th>Franchise</th></tr></thead><tbody><tr><td>Ocean View</td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td>Samba Studios</td><td><a href=\"/samba-de-amigo/3025-1483/\" data-ref-id=\"3025-1483\">Samba De Amigo</a></td></tr><tr><td>Carrier Zone</td><td><a href=\"/after-burner/3025-21/\" data-ref-id=\"3025-21\">After Burner</a></td></tr><tr><td>Dragon Canyon</td><td><a href=\"/panzer-dragoon/3025-461/\" data-ref-id=\"3025-461\">Panzer Dragoon</a></td></tr></tbody></table><h3>Rogue Cup</h3><table><thead><tr><th>Course Name</th><th>Franchise</th></tr></thead><tbody><tr><td>Temple Trouble</td><td><a href=\"/super-monkey-ball/3025-319/\" data-ref-id=\"3025-319\">Super Monkey Ball</a></td></tr><tr><td>Galactic Parade</td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td>Seasonal Shrines</td><td><a href=\"/shinobi/3025-362/\" data-ref-id=\"3025-362\">Shinobi</a></td></tr><tr><td>Rogue's Landing</td><td><a href=\"/skies-of-arcadia/3025-789/\" data-ref-id=\"3025-789\">Skies of Arcadia</a></td></tr></tbody></table><h3>Emerald Cup</h3><table><thead><tr><th>Course Name</th><th>Franchise</th></tr></thead><tbody><tr><td>Dream Valley</td><td><a href=\"/nights/3025-471/\" data-ref-id=\"3025-471\">Nights</a></td></tr><tr><td>Chilly Castle</td><td><a href=\"/billy-hatcher-and-the-giant-egg/3030-2290/\" data-ref-id=\"3030-2290\">Billy Hatcher and the Giant Egg</a></td></tr><tr><td>Graffiti City</td><td><a href=\"/jet-set-radio/3025-376/\" data-ref-id=\"3025-376\">Jet Set Radio</a></td></tr><tr><td>Sanctuary Falls</td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr></tbody></table><h3>Arcade Cup</h3><table><thead><tr><th>Course Name</th><th>Franchise</th></tr></thead><tbody><tr><td>Graveyard Gig</td><td><a href=\"/house-of-the-dead/3025-336/\" data-ref-id=\"3025-336\">House of the Dead</a></td></tr><tr><td>Adder's Lair</td><td><a href=\"/golden-axe/3025-251/\" data-ref-id=\"3025-251\">Golden Axe</a></td></tr><tr><td>Burning Depths</td><td><a href=\"/burning-rangers/3030-5765/\" data-ref-id=\"3030-5765\">Burning Rangers</a></td></tr><tr><td>Race of Ages</td><td><a href=\"/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a></td></tr></tbody></table><h3>Classic Cup</h3><table><thead><tr><th>Course Name</th><th>Franchise</th></tr></thead><tbody><tr><td>Sunshine Tour</td><td><a href=\"/samba-de-amigo/3025-1483/\" data-ref-id=\"3025-1483\">Samba De Amigo</a></td></tr><tr><td>Shibuya Downtown</td><td><a href=\"/jet-set-radio/3025-376/\" data-ref-id=\"3025-376\">Jet Set Radio</a></td></tr><tr><td>Roulette Road</td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td>Egg Hangar</td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr></tbody></table><h3>Downloadable Tracks/Bonus Tracks</h3><table><thead><tr><th>Course Name</th><th>Franchise</th></tr></thead><tbody><tr><td>OutRun Bay</td><td><a href=\"/outrun/3025-464/\" data-ref-id=\"3025-464\">OutRun</a></td></tr></tbody></table><h3>Arena Tracks</h3><table><thead><tr><th>Course Name</th><th>Franchise</th></tr></thead><tbody><tr><td>Neon Docks</td><td><a href=\"/sonic-the-hedgehog/3025-383/\" data-ref-id=\"3025-383\">Sonic the Hedgehog</a></td></tr><tr><td>Battle Bay</td><td><a href=\"/after-burner/3025-21/\" data-ref-id=\"3025-21\">After Burner</a></td></tr><tr><td>Creepy Courtyard</td><td><a href=\"/house-of-the-dead/3025-336/\" data-ref-id=\"3025-336\">House of the Dead</a></td></tr><tr><td>Rooftop Rumble</td><td><a href=\"/jet-set-radio/3025-376/\" data-ref-id=\"3025-376\">Jet Set Radio</a></td></tr><tr><td>Monkey Ball Park</td><td><a href=\"/super-monkey-ball/3025-319/\" data-ref-id=\"3025-319\">Super Monkey Ball</a></td></tr></tbody></table><h2>Game Modes</h2><p>There are a number of game modes that can be used in all of the game's tracks.</p><table><tbody><tr><td><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/14355/2380763-2380762-20121202143312.jpg\" data-ref-id=\"1300-2380763\" data-size=\"small\" data-ratio=\"1.5238095238095\" data-width=\"210\" data-embed-type=\"image\" style=\"width: 210px\"><a class=\"fluid-height\" style=\"padding-bottom:152.4%\" href=\"https://static.giantbomb.com/uploads/original/1/14355/2380763-2380762-20121202143312.jpg\" data-ref-id=\"1300-2380763\"><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380763-2380762-20121202143312.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380763-2380762-20121202143312.jpg 210w\" sizes=\"(max-width: 210px) 100vw, 210px\" data-width=\"210\"></a></figure></td><td>Race Courses</td></tr><tr><td><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/14355/2380768-2380766-20121202143314.jpg\" data-ref-id=\"1300-2380768\" data-size=\"small\" data-ratio=\"1.5140186915888\" data-width=\"214\" data-embed-type=\"image\" style=\"width: 214px\"><a class=\"fluid-height\" style=\"padding-bottom:151.4%\" href=\"https://static.giantbomb.com/uploads/original/1/14355/2380768-2380766-20121202143314.jpg\" data-ref-id=\"1300-2380768\"><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380768-2380766-20121202143314.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380768-2380766-20121202143314.jpg 214w\" sizes=\"(max-width: 214px) 100vw, 214px\" data-width=\"214\"></a></figure></td><td>Arena Courses</td></tr><tr><td><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/14355/2380770-2380769-20121202143316.jpg\" data-ref-id=\"1300-2380770\" data-size=\"small\" data-ratio=\"1.4954128440367\" data-width=\"218\" data-embed-type=\"image\" style=\"width: 218px\"><a class=\"fluid-height\" style=\"padding-bottom:149.5%\" href=\"https://static.giantbomb.com/uploads/original/1/14355/2380770-2380769-20121202143316.jpg\" data-ref-id=\"1300-2380770\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 218px) 100vw, 218px\" data-width=\"218\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380770-2380769-20121202143316.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380770-2380769-20121202143316.jpg 218w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380770-2380769-20121202143316.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380770-2380769-20121202143316.jpg 218w\" sizes=\"(max-width: 218px) 100vw, 218px\" data-width=\"218\"></noscript></a></figure></td><td>Race Courses</td></tr><tr><td><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/14355/2380772-2380771-20121202143318.jpg\" data-ref-id=\"1300-2380772\" data-size=\"small\" data-ratio=\"1.5377358490566\" data-width=\"212\" data-embed-type=\"image\" style=\"width: 212px\"><a class=\"fluid-height\" style=\"padding-bottom:153.8%\" href=\"https://static.giantbomb.com/uploads/original/1/14355/2380772-2380771-20121202143318.jpg\" data-ref-id=\"1300-2380772\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 212px) 100vw, 212px\" data-width=\"212\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380772-2380771-20121202143318.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380772-2380771-20121202143318.jpg 212w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380772-2380771-20121202143318.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380772-2380771-20121202143318.jpg 212w\" sizes=\"(max-width: 212px) 100vw, 212px\" data-width=\"212\"></noscript></a></figure></td><td>Arena Courses</td></tr><tr><td><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/14355/2380774-2380773-20121202143319.jpg\" data-ref-id=\"1300-2380774\" data-size=\"small\" data-ratio=\"1.5471698113208\" data-width=\"212\" data-embed-type=\"image\" style=\"width: 212px\"><a class=\"fluid-height\" style=\"padding-bottom:154.7%\" href=\"https://static.giantbomb.com/uploads/original/1/14355/2380774-2380773-20121202143319.jpg\" data-ref-id=\"1300-2380774\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 212px) 100vw, 212px\" data-width=\"212\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380774-2380773-20121202143319.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380774-2380773-20121202143319.jpg 212w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380774-2380773-20121202143319.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380774-2380773-20121202143319.jpg 212w\" sizes=\"(max-width: 212px) 100vw, 212px\" data-width=\"212\"></noscript></a></figure></td><td>Race Courses</td></tr><tr><td><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/14355/2380776-2380775-20121202130957.jpg\" data-ref-id=\"1300-2380776\" data-size=\"small\" data-ratio=\"1.5233644859813\" data-width=\"214\" data-embed-type=\"image\" style=\"width: 214px\"><a class=\"fluid-height\" style=\"padding-bottom:152.3%\" href=\"https://static.giantbomb.com/uploads/original/1/14355/2380776-2380775-20121202130957.jpg\" data-ref-id=\"1300-2380776\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 214px) 100vw, 214px\" data-width=\"214\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380776-2380775-20121202130957.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380776-2380775-20121202130957.jpg 214w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380776-2380775-20121202130957.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380776-2380775-20121202130957.jpg 214w\" sizes=\"(max-width: 214px) 100vw, 214px\" data-width=\"214\"></noscript></a></figure></td><td>Arena Courses</td></tr><tr><td><figure data-align=\"left\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/14355/2380793-2380791-20121202130955.jpg\" data-ref-id=\"1300-2380793\" data-size=\"small\" data-ratio=\"1.5142857142857\" data-width=\"210\" data-embed-type=\"image\" style=\"width: 210px\"><a class=\"fluid-height\" style=\"padding-bottom:151.4%\" href=\"https://static.giantbomb.com/uploads/original/1/14355/2380793-2380791-20121202130955.jpg\" data-ref-id=\"1300-2380793\"><img alt=\"No Caption Provided\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 210px) 100vw, 210px\" data-width=\"210\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380793-2380791-20121202130955.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380793-2380791-20121202130955.jpg 210w\"><noscript><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380793-2380791-20121202130955.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380793-2380791-20121202130955.jpg 210w\" sizes=\"(max-width: 210px) 100vw, 210px\" data-width=\"210\"></noscript></a></figure></td><td>Arena Courses</td></tr></tbody></table><h2>Version Differences</h2><h4>PC</h4><ul><li>Football Manager, Shogun, Team Fortress, General Winter, and Willemus are playable.</li><li>Yogscast and Ryo are downloadable content.</li><li>The only version capable of running at 60 frames per second.</li><li>There is no Bonus Edition of the PC version, leaving Metal Sonic and the OutRun Downloadable track as DLC only.</li><li>Uses Steam for online support such as achievements and online play.</li></ul><h4>PlayStation 3</h4><ul><li>No distinct differences from the other versions.</li></ul><h4>Xbox 360</h4><ul><li>Avatars are playable once unlocked.</li></ul><h4>Wii U</h4><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/14355/2380799-2380798-20121202124740.jpg\" data-ref-id=\"1300-2380799\" data-size=\"small\" data-ratio=\"0.565\" data-width=\"800\" data-embed-type=\"image\" style=\"width: 800px\"><a class=\"fluid-height\" style=\"padding-bottom:56.5%\" href=\"https://static.giantbomb.com/uploads/original/1/14355/2380799-2380798-20121202124740.jpg\" data-ref-id=\"1300-2380799\"><img alt=\"The Wii U Game Pad provides a map on the screen.\" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\" class=\"js-lazy-load-image\" data-src=\"https://www.giantbomb.com/a/uploads/scale_small/1/14355/2380799-2380798-20121202124740.jpg\" data-srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380799-2380798-20121202124740.jpg 800w, https://www.giantbomb.com/a/uploads/scale_medium/1/14355/2380799-2380798-20121202124740.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/1/14355/2380799-2380798-20121202124740.jpg 320w\"><noscript><img alt=\"The Wii U Game Pad provides a map on the screen.\" src=\"https://www.giantbomb.com/a/uploads/scale_small/1/14355/2380799-2380798-20121202124740.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/14355/2380799-2380798-20121202124740.jpg 800w, https://www.giantbomb.com/a/uploads/scale_medium/1/14355/2380799-2380798-20121202124740.jpg 480w, https://www.giantbomb.com/a/uploads/scale_small/1/14355/2380799-2380798-20121202124740.jpg 320w\" sizes=\"(max-width: 320px) 100vw, 320px\" data-width=\"320\"></noscript></a><figcaption>The Wii U Game Pad provides a map on the screen.</figcaption></figure><ul><li>Miis are playable once unlocked.</li><li>Up to five players can play on one console, with four players using standard controllers and one player on the Game Pad.</li><li>If there is no player on the Game Pad, it turns into a map that can also provide a rear view if held up to the screen. It also shows a chase cam for items that are fired at other players. It also shows which player is in what place and what item they are holding. When playing with more than one player, the map will center around the lead human player.</li><li>The Game Pad also provides for off-TV play by sliding down on the touch screen. Slide back up to return the screen to the TV.</li><li>Motion controls can be used with Wii Remotes or the Wii U Game Pad.</li><li>Contains two Party Game modes, Ninja Tag and Banana Heist, exclusive to this version. Neither mode can be played online however.</li><li>Metal Sonic and OutRun Bay are included by default, as the Wii U version does not support downloadable content.</li></ul><p><b>PlayStation Vita</b></p><ul><li>Each race goes up to eight opponents as opposed to 10 on console versions.</li><li>You cannot play World Tour mode with friends.</li></ul><p><b>Nintendo 3DS</b></p><ul><li>Miis are playable once unlocked.</li><li>Metal Sonic and OutRun Bay are included by default, as the 3DS version does not support downloadable content.</li><li>This version is built from the ground-up separate from the other versions of the game. As a result, characters and tracks have lower detail due to system performance.</li></ul>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-38173",
+      "id": 38173,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/1/12541/3027171-sart_fop_cs_rgb_120619.jpg",
+        "image_tags": "All Images,Box Art"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-38173/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 91
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-38173/?filter=image_tag:Box%20Art",
+          "name": "Box Art",
+          "total": 20
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-38173/?filter=image_tag:PAX%20Prime%202012",
+          "name": "PAX Prime 2012",
+          "total": 5
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-38173/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 58
+        }
+      ],
+      "name": "Sonic & All-Stars Racing Transformed",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-18/",
+          "id": 18,
+          "name": "PEGI: 7+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-29/",
+          "id": 29,
+          "name": "ESRB: E10+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-14/",
+          "id": 14,
+          "name": "OFLC: G"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-25/",
+          "id": 25,
+          "name": "CERO: A"
+        }
+      ],
+      "original_release_date": "2012-11-16",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-20/",
+          "id": 20,
+          "name": "Xbox 360",
+          "site_detail_url": "https://www.giantbomb.com/xbox-360/3045-20/",
+          "abbreviation": "X360"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-35/",
+          "id": 35,
+          "name": "PlayStation 3",
+          "site_detail_url": "https://www.giantbomb.com/playstation-3/3045-35/",
+          "abbreviation": "PS3"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-88/",
+          "id": 88,
+          "name": "PlayStation Network (PS3)",
+          "site_detail_url": "https://www.giantbomb.com/playstation-network-ps3/3045-88/",
+          "abbreviation": "PS3N"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-94/",
+          "id": 94,
+          "name": "PC",
+          "site_detail_url": "https://www.giantbomb.com/pc/3045-94/",
+          "abbreviation": "PC"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-96/",
+          "id": 96,
+          "name": "iPhone",
+          "site_detail_url": "https://www.giantbomb.com/iphone/3045-96/",
+          "abbreviation": "IPHN"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-117/",
+          "id": 117,
+          "name": "Nintendo 3DS",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-3ds/3045-117/",
+          "abbreviation": "3DS"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-121/",
+          "id": 121,
+          "name": "iPad",
+          "site_detail_url": "https://www.giantbomb.com/ipad/3045-121/",
+          "abbreviation": "IPAD"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-123/",
+          "id": 123,
+          "name": "Android",
+          "site_detail_url": "https://www.giantbomb.com/android/3045-123/",
+          "abbreviation": "ANDR"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-129/",
+          "id": 129,
+          "name": "PlayStation Vita",
+          "site_detail_url": "https://www.giantbomb.com/playstation-vita/3045-129/",
+          "abbreviation": "VITA"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-138/",
+          "id": 138,
+          "name": "Nintendo 3DS eShop",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-3ds-eshop/3045-138/",
+          "abbreviation": "3DSE"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-139/",
+          "id": 139,
+          "name": "Wii U",
+          "site_detail_url": "https://www.giantbomb.com/wii-u/3045-139/",
+          "abbreviation": "WiiU"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-143/",
+          "id": 143,
+          "name": "PlayStation Network (Vita)",
+          "site_detail_url": "https://www.giantbomb.com/playstation-network-vita/3045-143/",
+          "abbreviation": "PSNV"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-all-stars-racing-transformed/3030-38173/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": null,
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-93776/",
+      "date_added": "2025-08-23 04:49:25",
+      "date_last_updated": "2025-08-26 09:55:54",
+      "deck": "A multiplayer party game based on the Sonic the Hedgehog series.",
+      "description": null,
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": 2025,
+      "guid": "3030-93776",
+      "id": 93776,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/35/354214/3788039-6104925977-capsu.jpg",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/35/354214/3788039-6104925977-capsu.jpg",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/35/354214/3788039-6104925977-capsu.jpg",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/35/354214/3788039-6104925977-capsu.jpg",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/35/354214/3788039-6104925977-capsu.jpg",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/35/354214/3788039-6104925977-capsu.jpg",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/35/354214/3788039-6104925977-capsu.jpg",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/35/354214/3788039-6104925977-capsu.jpg",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/35/354214/3788039-6104925977-capsu.jpg",
+        "image_tags": "All Images"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-93776/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 1
+        }
+      ],
+      "name": "Sonic Rumble",
+      "number_of_user_reviews": 0,
+      "original_game_rating": null,
+      "original_release_date": null,
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-94/",
+          "id": 94,
+          "name": "PC",
+          "site_detail_url": "https://www.giantbomb.com/pc/3045-94/",
+          "abbreviation": "PC"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-96/",
+          "id": 96,
+          "name": "iPhone",
+          "site_detail_url": "https://www.giantbomb.com/iphone/3045-96/",
+          "abbreviation": "IPHN"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-121/",
+          "id": 121,
+          "name": "iPad",
+          "site_detail_url": "https://www.giantbomb.com/ipad/3045-121/",
+          "abbreviation": "IPAD"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-123/",
+          "id": 123,
+          "name": "Android",
+          "site_detail_url": "https://www.giantbomb.com/android/3045-123/",
+          "abbreviation": "ANDR"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-rumble/3030-93776/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": "Sonic the Hedgehog 4: Episode 2",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-37124/",
+      "date_added": "2012-01-02 04:14:21",
+      "date_last_updated": "2017-09-06 23:39:06",
+      "deck": "Sonic brings Tails along for the second and final episode of Sonic The Hedgehog 4, with an enhanced game engine, online and offline co-op, and special content exclusive to players who own Episode I.",
+      "description": "<h2>Overview</h2><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/1/18437/2128566-petue.jpg\" data-ref-id=\"1300-2128566\" data-size=\"small\" data-ratio=\"0.562\" data-width=\"1000\" data-embed-type=\"image\" style=\"width: 1000px\"><a class=\"fluid-height\" style=\"padding-bottom:56.2%\" href=\"https://static.giantbomb.com/uploads/original/1/18437/2128566-petue.jpg\" data-ref-id=\"1300-2128566\"><img alt=\"No Caption Provided\" src=\"https://www.giantbomb.com/a/uploads/scale_super/1/18437/2128566-petue.jpg\" srcset=\"https://www.giantbomb.com/a/uploads/original/1/18437/2128566-petue.jpg 1000w, https://www.giantbomb.com/a/uploads/scale_super/1/18437/2128566-petue.jpg 960w, https://www.giantbomb.com/a/uploads/scale_medium/1/18437/2128566-petue.jpg 480w\" sizes=\"(max-width: 960px) 100vw, 960px\" data-width=\"960\"></a></figure><p>Sonic the Hedgehog 4: Episode II is a 2.5D side-scrolling platformer developed by <a href=\"https://www.giantbomb.com/dimps-corporation/3010-119/\" data-ref-id=\"3010-119\">Dimps</a> (in conjunction with <a href=\"https://www.giantbomb.com/sonic-team/3010-781/\" data-ref-id=\"3010-781\">Sonic Team</a>) and published digitally by <a href=\"https://www.giantbomb.com/sega/3010-62/\" data-ref-id=\"3010-62\">Sega</a> for the <a href=\"/xbox-360/3045-20/\" data-ref-id=\"3045-20\">Xbox 360</a> (via <a href=\"/xbox-360-games-store/3045-86/\" data-ref-id=\"3045-86\">Xbox Live Arcade</a>), <a href=\"/playstation-3/3045-35/\" data-ref-id=\"3045-35\">PlayStation 3</a> (via <a href=\"/playstation-network/3015-2623/\" data-ref-id=\"3015-2623\">PlayStation Network</a>), <a href=\"/pc/3045-94/\" data-ref-id=\"3045-94\">PC</a> (via <a href=\"/steam/3015-718/\" data-ref-id=\"3015-718\">Steam</a>), and <a href=\"/iphone/3045-96/\" data-ref-id=\"3045-96\">iOS</a> and <a href=\"/android/3045-123/\" data-ref-id=\"3045-123\">Android</a> devices on May 15-17, 2012. It was later released for the <a href=\"/ouya/3045-154/\" data-ref-id=\"3045-154\">Ouya</a> on July 3, 2013.</p><p>The sequel to <a href=\"/sonic-the-hedgehog-4-episode-i/3030-28078/\" data-ref-id=\"3030-28078\">Sonic the Hedgehog 4: Episode I</a>, Episode II brings back numerous elements from <a href=\"/sonic-the-hedgehog-2/3030-1662/\" data-ref-id=\"3030-1662\">Sonic the Hedgehog 2</a> and <a href=\"/sonic-cd/3030-14433/\" data-ref-id=\"3030-14433\">Sonic CD</a>, including <a href=\"/sonic-the-hedgehog/3005-73/\" data-ref-id=\"3005-73\">Sonic's</a> buddy <a href=\"/tails/3005-45/\" data-ref-id=\"3005-45\">Tails</a> as a co-operative companion (played either as <a href=\"/ai-companion/3015-143/\" data-ref-id=\"3015-143\">A.I.</a> or with another player, both <a href=\"/online/3015-559/\" data-ref-id=\"3015-559\">online</a> and offline) and the return of both <a href=\"/little-planet/3035-4132/\" data-ref-id=\"3035-4132\">Little Planet</a> and <a href=\"/metal-sonic/3005-2273/\" data-ref-id=\"3005-2273\">Metal Sonic</a>. The game also featured Red Star Rings from <a href=\"/sonic-colors/3030-31428/\" data-ref-id=\"3030-31428\">Sonic Colors</a> and <a href=\"/sonic-generations/3030-34833/\" data-ref-id=\"3030-34833\">Sonic Generations</a> and replaces the Special Stage with the one used in <a href=\"/sonic-the-hedgehog-2/3030-1662/\" data-ref-id=\"3030-1662\">Sonic the Hedgehog 2</a>.</p><p>Players who own Episode I on the same system can play a bonus episode, titled \"Episode Metal\", in which players play as <a href=\"/metal-sonic/3005-2273/\" data-ref-id=\"3005-2273\">Metal Sonic</a> solo through a shortened modified version of the four zones from Episode I.</p><h2>Xbox Live Avatar Items</h2><p>For Xbox 360 players, multiple avatar items were released for purchase on the <a href=\"/xbox-live-marketplace/3045-86/\" data-ref-id=\"3045-86\">Xbox Live Marketplace</a>. All attire is available for both genders.</p><figure data-align=\"right\" data-img-src=\"https://static.giantbomb.com/uploads/original/15/158170/2205625-thumblg.png\" data-ref-id=\"1300-2205625\" data-size=\"small\" data-ratio=\"1\" data-width=\"300\" data-embed-type=\"image\" style=\"width: 300px\"><a class=\"fluid-height\" style=\"padding-bottom:100.0%\" href=\"https://static.giantbomb.com/uploads/original/15/158170/2205625-thumblg.png\" data-ref-id=\"1300-2205625\"><img alt=\"The Tails Hoodie for Women\" src=\"https://www.giantbomb.com/a/uploads/original/15/158170/2205625-thumblg.png\" srcset=\"https://www.giantbomb.com/a/uploads/original/15/158170/2205625-thumblg.png 300w\" sizes=\"(max-width: 300px) 100vw, 300px\" data-width=\"300\"></a><figcaption>The Tails Hoodie for Women</figcaption></figure><ul><li>Tails Costume</li><li>Half-Pipe Special Stage</li><li>Drawstring Tails Plushie</li><li>T-Shirt</li><li>Metal Sonic Toy</li><li>Tails Hoodie</li><li>Sonic Hoodie</li><li>Game Cartridge</li><li>Metal Sonic Helmet</li><li><a href=\"/capsule-toy/3055-1149/\" data-ref-id=\"3055-1149\">Capsule Toy</a></li><li><a href=\"/badnik/3015-2978/\" data-ref-id=\"3015-2978\">Badnik</a> Duo</li></ul><h2>PC System Requirements</h2><p><b>Minimum System Requirements:</b></p><ul><li>OS: Windows® XP/ Vista SP2/ 7</li><li>Processor: Pentium®4 3.2 GHz or Athlon™64 3000+</li><li>RAM: 1GB for XP and 2 GB for Vista/7</li><li>Graphics: 256 MB, GeForce® 7600 or</li><li>ATi Radeon™ X1300</li><li>DirectX®: 9.0c</li><li>Sound: DirectX® compatible</li><li>Hard Disk free space: 2 GB</li></ul><p><b>Recommended System Requirements:</b></p><ul><li>Processor: Intel® Core™2 DUO @ 2.4 GHz or Athlon™64 X2 4200</li><li>RAM: 2 GB</li><li>Graphics: 512 MB, NVIDIAv GeForce® 8800 or ATI Radeon™ HD 3800</li><li>Sound: DirectX® compatible</li><li>Hard Disk free space: 2 GB</li></ul>",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-37124",
+      "id": 37124,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/9/93770/2206928-sonic4.jpg",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/9/93770/2206928-sonic4.jpg",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/9/93770/2206928-sonic4.jpg",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/9/93770/2206928-sonic4.jpg",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/9/93770/2206928-sonic4.jpg",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/9/93770/2206928-sonic4.jpg",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/9/93770/2206928-sonic4.jpg",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/9/93770/2206928-sonic4.jpg",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/9/93770/2206928-sonic4.jpg",
+        "image_tags": "All Images,Box Art"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-37124/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 96
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-37124/?filter=image_tag:Android%20Screenshots",
+          "name": "Android Screenshots",
+          "total": 25
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-37124/?filter=image_tag:Box%20Art",
+          "name": "Box Art",
+          "total": 2
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-37124/?filter=image_tag:Concept%20Art",
+          "name": "Concept Art",
+          "total": 14
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-37124/?filter=image_tag:PAX%20East%202012",
+          "name": "PAX East 2012",
+          "total": 2
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-37124/?filter=image_tag:PC%20Screenshots",
+          "name": "PC Screenshots",
+          "total": 16
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-37124/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 59
+        }
+      ],
+      "name": "Sonic the Hedgehog 4: Episode II",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-6/",
+          "id": 6,
+          "name": "ESRB: E"
+        }
+      ],
+      "original_release_date": "2012-05-15",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-86/",
+          "id": 86,
+          "name": "Xbox 360 Games Store",
+          "site_detail_url": "https://www.giantbomb.com/xbox-360-games-store/3045-86/",
+          "abbreviation": "XBGS"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-88/",
+          "id": 88,
+          "name": "PlayStation Network (PS3)",
+          "site_detail_url": "https://www.giantbomb.com/playstation-network-ps3/3045-88/",
+          "abbreviation": "PS3N"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-94/",
+          "id": 94,
+          "name": "PC",
+          "site_detail_url": "https://www.giantbomb.com/pc/3045-94/",
+          "abbreviation": "PC"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-96/",
+          "id": 96,
+          "name": "iPhone",
+          "site_detail_url": "https://www.giantbomb.com/iphone/3045-96/",
+          "abbreviation": "IPHN"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-121/",
+          "id": 121,
+          "name": "iPad",
+          "site_detail_url": "https://www.giantbomb.com/ipad/3045-121/",
+          "abbreviation": "IPAD"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-123/",
+          "id": 123,
+          "name": "Android",
+          "site_detail_url": "https://www.giantbomb.com/android/3045-123/",
+          "abbreviation": "ANDR"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-124/",
+          "id": 124,
+          "name": "Windows Phone",
+          "site_detail_url": "https://www.giantbomb.com/windows-phone/3045-124/",
+          "abbreviation": "WP"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-154/",
+          "id": 154,
+          "name": "Ouya",
+          "site_detail_url": "https://www.giantbomb.com/ouya/3045-154/",
+          "abbreviation": "OUYA"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-155/",
+          "id": 155,
+          "name": "Amazon Fire TV",
+          "site_detail_url": "https://www.giantbomb.com/amazon-fire-tv/3045-155/",
+          "abbreviation": "FIRE"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-164/",
+          "id": 164,
+          "name": "Fuze Tomahawk F1",
+          "site_detail_url": "https://www.giantbomb.com/fuze-tomahawk-f1/3045-164/",
+          "abbreviation": "TF1"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-the-hedgehog-4-episode-ii/3030-37124/",
+      "resource_type": "game"
+    },
+    {
+      "aliases": "Sonic RPG",
+      "api_detail_url": "https://www.giantbomb.com/api/game/3030-20641/",
+      "date_added": "2008-05-18 09:24:37",
+      "date_last_updated": "2013-05-04 10:40:58",
+      "deck": "BioWare takes Sonic the Hedgehog in a whole new direction with this DS RPG.",
+      "description": "<h2>Overview</h2>Sonic Chronicles is a Role-Playing Game from the folks over at Bioware, best known for their work on other RPGs like Knights of the Old Repulic, Neverwinter Nights and Mass Effect. In this turn based RPG you can have up to four characters from the Sonic franchise in your party: including <a data-ref-id=\"3005-73\" href=\"/sonic-the-hedgehog/3005-73/\" slug=\"sonic-the-hedgehog\">         Sonic</a>, <a data-ref-id=\"3005-45\" href=\"/tails/3005-45/\" slug=\"tails\">        Tails</a>, <a data-ref-id=\"3005-948\" href=\"/amy-rose/3005-948/\" slug=\"amy-rose\">       Amy</a>, <a data-ref-id=\"3005-204\" href=\"/knuckles/3005-204/\" slug=\"knuckles\">      Knuckles</a>, <a data-ref-id=\"3005-811\" href=\"/shadow-the-hedgehog/3005-811/\" slug=\"shadow-the-hedgehog\">     Shadow</a> and other fan-favorites.<br/> <h2>Story</h2> Sonic and friends have finally defeated <a data-ref-id=\"3005-293\" href=\"/dr-eggman/3005-293/\" slug=\"dr-eggman\">    Dr.Robotnik</a>, but trouble seems to be brewing in Sonic's world. With Eggman defeated, who could be causing trouble? Sonic and friends, of course, are on the job.<br/> <h2>Gameplay</h2> Sonic Chronicles plays like a traditional RPG, with a few quirks to make it feel more like Sonic. On the games overworld, players will find a number of interaction points, where they must use to proper character to dash around loops, climb walls, fly across gaps, or a variety of other actions. Players also pick up rings on the overworld, which act as the games currency. Puzzles are also found on the overworld, and usually consist of pressing buttons in the right order. Puzzles must be activated before the player can attempt them, and are activated by speaking to an NPC. You can lso give rings to that NPC to receive a tip.<br/><br/> Each character has four changeable stats and two unchangeable stats. The first four are:<br/><br/> <b>Speed:</b> Determines the number of turns a character could have in a battle. Also determines how well a character can chase or flee from enemies<br/> <b>Attack:</b> Determines the accuracy of a character's attack<br/> <b>Defense:</b> Determines how well a character evades opposing attacks<br/> <b>Luck:</b> Determines the chance of having a critical hit, and the chance of having an ambush on opponents (have one free turn of attacks) or being ambushed by them (opponents get one free turn of attacks)<br/><br/> The other two are:<br/><br/> <b>Damage:</b> Determines how much damage a character naturally dishes out<br/> <b>Armor:</b> Determines how much damage a character naturally mitigates<br/><br/> Both of these stats could be found in the Codex in the game. The Codex also gives background to the characters and some important events. Note that the Codex only gives general information about those stats (eg. saying that Sonic has weak damage, E-123 Omega has high armor and damage). <br/><br/> Each time a character levels up, they get points (usually 3) for upgrading the first 4 stats. You also get 5 points to upgrade POW moves (5 to buy a new ability, 10 to upgrade already existing POW move, 15 to upgrade a Level 2 move). In addition, sometimes rarely used characters \"catch up\". That means they level up depending on how far behind they were to the other characters. That also means a lot of points for stats and POW moves.  <br/><br/> Each character can equip a number of items and Chaos. Players can equip accessories, shoes, and glove items, which boost stats. Characters stats include attack, defense, speed, and luck. Each stat will make characters more powerful as they rise. Players have the opportunity to boost the stat of their choice upon leveling up, as well as putting points into a selected POW ability. Each character hsa unique POW abilities, and some POW abilities require specific characters in the party in order to be used.<br/> <br/>Battles begin when the player encounters and touches an enemy on the overworld. The battle system is turn based, with characters able to take multiple actions every turn. Sonic, for example, has three actions every turn. Characters have a life bar and a POW bar, each being depleted when the character takes damage or uses a POW attack. Players can use a basic attack, a POW attack, defend, use items, or flee. Basic attacks are simple, and require no POW points or player action. POW attacks are more powerful, and will consume POW points when used. POW attacks require special actions using the touch screen, as well. A blend of tapping and dragging the stylus make these attacks a challenge, and will determine how effective they are or if they are executed at all. POW attacks range from combat abilities to healing. Players also must make touch screen actions when enemies use their special abilities.<br/><br/> When characters defend, they abstain from acting in favor of taking less damage, and charging up POW points. Characters will regain POW points for each turn they have. Characters can also use items, which range from character buffs to replenishing HP and POW points.<br/><br/> When fleeing, a mini-game occurs where you chase the enemies or vice-versa. You touch the characters for them to jump. You try to jump over the crates or to take rings in the air, and you also try to touch the speed pads on the ground to speed up the team. If you reach the enemy or vice-versa, the fleeing party misses a turn. That means you or the enemy could land a lot of blows on the other side. If the enemy escapes, battle is stopped. If your team escapes, the opponents will be stunned and can't challenge you after they get unstunned.  <br/><br/> There are many status effects in Sonic Chronicles battles, from old favorites like poison, to new ideas such as distraction. Each has an adverse effect on the character. Alternatively, there are also status buffs, including greater speed or attack. <br/><br/> Players take on missions throughout the game, many of which involve gathering items. Most story progression is done through missions. Mission goals are represented on the map by stars, guiding players easily to their destination.<br/><br/> Another aspect is the collection of Chaos. Chaos begin as eggs, which are scattered across the landscape. After a period of incubation, they will hatch. Each Chao has special attributes to help the player, and can be equipped. For example, <a data-ref-id=\"3005-4691\" href=\"/cream-the-rabbit/3005-4691/\" slug=\"cream-the-rabbit\">   Cream the Rabbit'</a>s Chao, Cheese, will boost the luck stat of all characters. There are different rarities in the Chaos: Common, Uncommon, Rare and Unique.",
+      "expected_release_day": null,
+      "expected_release_month": null,
+      "expected_release_quarter": null,
+      "expected_release_year": null,
+      "guid": "3030-20641",
+      "id": 20641,
+      "image": {
+        "icon_url": "https://www.giantbomb.com/a/uploads/square_avatar/8/87790/1803658-box_sonicctdb.png",
+        "medium_url": "https://www.giantbomb.com/a/uploads/scale_medium/8/87790/1803658-box_sonicctdb.png",
+        "screen_url": "https://www.giantbomb.com/a/uploads/screen_medium/8/87790/1803658-box_sonicctdb.png",
+        "screen_large_url": "https://www.giantbomb.com/a/uploads/screen_kubrick/8/87790/1803658-box_sonicctdb.png",
+        "small_url": "https://www.giantbomb.com/a/uploads/scale_small/8/87790/1803658-box_sonicctdb.png",
+        "super_url": "https://www.giantbomb.com/a/uploads/scale_large/8/87790/1803658-box_sonicctdb.png",
+        "thumb_url": "https://www.giantbomb.com/a/uploads/scale_avatar/8/87790/1803658-box_sonicctdb.png",
+        "tiny_url": "https://www.giantbomb.com/a/uploads/square_mini/8/87790/1803658-box_sonicctdb.png",
+        "original_url": "https://www.giantbomb.com/a/uploads/original/8/87790/1803658-box_sonicctdb.png",
+        "image_tags": "All Images,Box Art"
+      },
+      "image_tags": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20641/?filter=image_tag:All%20Images",
+          "name": "All Images",
+          "total": 157
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20641/?filter=image_tag:Box%20Art",
+          "name": "Box Art",
+          "total": 6
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20641/?filter=image_tag:DS%20Screenshots",
+          "name": "DS Screenshots",
+          "total": 147
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/images/3030-20641/?filter=image_tag:Screenshots",
+          "name": "Screenshots",
+          "total": 103
+        }
+      ],
+      "name": "Sonic Chronicles: The Dark Brotherhood",
+      "number_of_user_reviews": 0,
+      "original_game_rating": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-6/",
+          "id": 6,
+          "name": "ESRB: E"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-18/",
+          "id": 18,
+          "name": "PEGI: 7+"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-25/",
+          "id": 25,
+          "name": "CERO: A"
+        },
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/game_rating/3065-14/",
+          "id": 14,
+          "name": "OFLC: G"
+        }
+      ],
+      "original_release_date": "2008-09-30",
+      "platforms": [
+        {
+          "api_detail_url": "https://www.giantbomb.com/api/platform/3045-52/",
+          "id": 52,
+          "name": "Nintendo DS",
+          "site_detail_url": "https://www.giantbomb.com/nintendo-ds/3045-52/",
+          "abbreviation": "DS"
+        }
+      ],
+      "site_detail_url": "https://www.giantbomb.com/sonic-chronicles-the-dark-brotherhood/3030-20641/",
+      "resource_type": "game"
+    }
+  ],
+  "version": "1.0"
+}
